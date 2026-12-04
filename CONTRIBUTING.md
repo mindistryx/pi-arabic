@@ -8,7 +8,9 @@ npm run check
 npm test
 ```
 
-For renderer work, clone the exact Pi `v1.8.0` tag into a separate directory, apply `patches/pi-v1.8.0.patch`, and use `scripts/upstream-linux.sh <checkout>` (Bash, Node 26, npm). The script hydrates the matching `pi-ai` release catalog, builds, checks, and invokes the upstream isolated test runner. Do not point it at a user npm installation. Then run:
+For renderer work, clone the exact Pi `v1.8.0` tag into a separate directory, apply `patches/pi-v1.8.0.patch`, and use `scripts/upstream-linux.sh <checkout>` (Bash, Node 22, npm). The script hydrates the matching `pi-ai` release catalog, builds, checks, and invokes the upstream isolated test runner. Do not point it at a user npm installation.
+
+The script exits before that work unless `fd --help` mentions `--no-require-git` (install `fd-find` and symlink `fdfind` to `fd`; an older distro `fd` is not enough), `rg` is on `PATH`, and `cargo --version` is 1.85 or newer. That cargo release is the minimum for the Rust edition 2024 env daemon, which the script builds after `build:offline`. The MCP and env process-cleanup tests also need `ps` (Debian/Ubuntu package `procps`). After the script finishes, run:
 
 ```sh
 node test/unicode-layout.mjs ../pi-1.8.0

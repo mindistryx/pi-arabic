@@ -27,4 +27,4 @@ node ./pi-arabic-1.0.0/node_modules/@mindistryx/pi-arabic-runtime/launcher.mjs
 
 غيّرت الإعداد؟ أعد تشغيل Pi Arabic. إذا محدد `PI_TUI_BIDI` بالطرفية، ياخذ الأولوية. إذا نسخ النص من تحديد الطرفية طلع بحروف عرض، استخدم نسخ آخر رسالة من Pi أو التحديد من وضع ملء الشاشة.
 
-اختبرنا العربي على Windows Terminal وLinux مع tmux. راجع [جدول التوافق](docs/compatibility.md) قبل تجربة طرفية ثانية؛ ما ندّعي دعم الفارسية والأردية والعبرية في هذا الإصدار. [قبل](docs/media/before.png) · [بعد](docs/media/after.png) · [عرض قصير](docs/media/demo.gif)
+اختبرنا العربي على Windows Terminal وLinux مع tmux. راجع [جدول التوافق](docs/compatibility.md) و[حل المشاكل](docs/troubleshooting.md) قبل تجربة طرفية ثانية؛ ما ندّعي دعم الفارسية والأردية والعبرية في هذا الإصدار. [قبل](docs/media/before.png) · [بعد](docs/media/after.png) · [عرض قصير](docs/media/demo.gif)
