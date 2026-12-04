@@ -16,7 +16,7 @@ if (metadata.version !== '1.8.0' || !existsSync(cli)) {
 // Self-update must not overwrite a pinned side-by-side build or touch the stock installation.
 const { blocked, directory, addExtension } = planLaunch(args, process.env);
 if (blocked) {
-  console.error('Pi Arabic cannot self-update. Install a newer Pi Arabic runtime in a new directory.');
+  console.error('Pi Arabic cannot self-update. Update it with: npm install -g @mindistryx/pi-arabic-runtime@beta');
   process.exit(2);
 }
 try {

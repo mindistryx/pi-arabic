@@ -1,0 +1,47 @@
+name: Publish to npm (trusted publishing)
+# Manual only. Requires the npm trusted publisher to be configured for BOTH packages on npmjs.com
+# (owner MindistryX, repository pi-arabic, workflow publish.yml). No npm token is stored in GitHub.
+on:
+  workflow_dispatch:
+    inputs:
+      dist-tag:
+        description: npm dist-tag
+        required: true
+        default: beta
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+          registry-url: 'https://registry.npmjs.org'
+      - run: npm install -g npm@11.21.3
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fd-find ripgrep
+          sudo ln -s "$(which fdfind)" /usr/local/bin/fd
+      - run: |
+          npm ci --ignore-scripts
+          npm run check
+          npm test
+          git clone --depth 1 --branch v1.8.0 https://github.com/earendil-works/pi.git "$RUNNER_TEMP/upstream"
+          test "$(git -C "$RUNNER_TEMP/upstream" rev-parse HEAD)" = 867444aa64f64a5dd69efe74a620530fa5fd37ea
+          git -C "$RUNNER_TEMP/upstream" apply "$GITHUB_WORKSPACE/patches/pi-v1.8.0.patch"
+          bash scripts/upstream-linux.sh "$RUNNER_TEMP/upstream"
+          node test/unicode-layout.mjs "$RUNNER_TEMP/upstream"
+          npm run build:runtime -- "$RUNNER_TEMP/upstream"
+      - env:
+          TAG: ${{ inputs.dist-tag }}
+        run: |
+          npm publish ./artifacts/mindistryx-pi-arabic-runtime-*.tgz --tag "$TAG" --provenance --access public
+          npm publish --tag "$TAG" --provenance --access public --ignore-scripts

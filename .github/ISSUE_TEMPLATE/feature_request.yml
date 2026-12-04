@@ -1,0 +1,44 @@
+name: "Feature request / طلب ميزة"
+description: "Suggest a change to Pi Arabic. Use synthetic examples only. اقترح تعديلاً على Pi Arabic. الأمثلة تكون تجريبية فقط."
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Synthetic text only.** Never paste API keys, credentials, private prompts, or session files.
+
+        **نص تجريبي فقط.** لا تلصق مفاتيح API أو بيانات دخول أو برومبتات خاصة أو ملفات جلسات.
+
+        The `pi-arabic` extension on stock Pi cannot enable Arabic rendering. Request rendering changes against the `pi-arabic` command from `@mindistryx/pi-arabic-runtime`.
+
+        إضافة `pi-arabic` على Pi العادي ما تقدر تفعّل عرض العربي. اطلب تعديلات العرض على أمر `pi-arabic` من حزمة التشغيل.
+  - type: checkboxes
+    id: synthetic
+    attributes:
+      label: "Safety / أمان البلاغ"
+      description: "Required before the request can be submitted. مطلوب قبل إرسال الطلب."
+      options:
+        - label: "Synthetic text only: no API keys, credentials, private prompts, or session files. / نص تجريبي فقط: بلا مفاتيح أو بيانات دخول أو برومبتات خاصة أو ملفات جلسات."
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / المشكلة"
+      description: "What is hard to do today? Use a synthetic example if you need one. شنو الصعب حالياً؟ إذا تحتاج مثال، خلّه تجريبي."
+      placeholder: "Soft-wrapped Arabic in a narrow terminal loses the paragraph direction."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposal / الاقتراح"
+      description: "What you would like pi-arabic to do. شنو تحب أن pi-arabic يسوي."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives you tried / بدائل جربتها"
+      description: "Optional. For example /arabic native, another font, or stock pi. اختياري. مثلاً /arabic native أو خط ثاني أو pi العادي."
+    validations:
+      required: false

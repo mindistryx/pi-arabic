@@ -1,7 +1,27 @@
 # Pi Arabic runtime
 
-This is the separate, version-pinned runtime for [Pi Arabic](https://github.com/MindistryX/pi-arabic), based on Pi 1.8.0. It does not install or replace a command named `pi`. Its command is `pi-arabic`. Requires Node.js 22.19 or newer. Use `/arabic status` or `/arabic doctor` in the TUI. The main Pi Arabic repository contains the source patch, compatibility matrix, and rollback instructions.
+Arabic and RTL rendering for [Pi Coding Agent](https://github.com/MindistryX/pi-arabic). This package provides the `pi-arabic` command, pinned to Pi 1.8.0. Public beta `1.0.0-beta.1`. It does not install or replace a command named `pi`.
 
-Ordinary Pi profiles and sessions are shared unless you supply `--agent-dir` to isolate them. The runtime does not use stock Pi self-update; install a newer Arabic runtime explicitly in another directory. To roll back, run `pi` as before. The only extra profile state is `pi-arabic.json`, created when you change mode.
+Installing only the `pi-arabic` extension on stock Pi does **not** enable Arabic rendering. This runtime does.
 
-`licenses/` contains upstream Pi, Unicode data and dependency notices. Security fixes from upstream must be separately ported and released.
+Requires Node.js 22.19 or newer (npm is included) and a terminal font with Arabic coverage.
+
+```sh
+npm install -g @mindistryx/pi-arabic-runtime@beta
+pi-arabic
+```
+
+`pi-arabic` accepts the same arguments as `pi` and uses the same profile, providers, logins, models, settings, skills, extensions, and sessions. Separate profile: `pi-arabic --agent-dir ./arabic-test-profile`.
+
+- Update: `npm install -g @mindistryx/pi-arabic-runtime@beta`
+- Roll back to this beta: `npm install -g @mindistryx/pi-arabic-runtime@1.0.0-beta.1`
+- Use stock Pi at any time: run `pi`
+- Uninstall: `npm uninstall -g @mindistryx/pi-arabic-runtime`
+
+Optional: delete `pi-arabic.json` from the Pi profile (default `~/.pi/agent/`).
+
+Pi’s self-update is blocked in `pi-arabic`. If the shell cannot find the command, reopen the terminal so the npm global bin directory is on `PATH`. Use `/arabic status` or `/arabic doctor`. A mode applies after you restart `pi-arabic`. `PI_TUI_BIDI` (`visual`, `native`, `auto`, `off`) overrides the saved mode.
+
+`licenses/` contains `Apache-2.0.txt`, generated MIT notices for packages that publish no license file, `dependency-index.json`, and the upstream Pi and Unicode notices. Install steps and the security audit: [docs/install.md](https://github.com/MindistryX/pi-arabic/blob/main/docs/install.md), [docs/security-audit.md](https://github.com/MindistryX/pi-arabic/blob/main/docs/security-audit.md). Upstream security fixes need a new Pi Arabic release; they are not applied by Pi self-update.
+
+Offline: download `mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz` and `SHA256SUMS` from [v1.0.0-beta.1](https://github.com/MindistryX/pi-arabic/releases/tag/v1.0.0-beta.1), verify (`sha256sum -c SHA256SUMS`, or PowerShell `Get-FileHash -Algorithm SHA256`), then `npm install -g ./mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz`.

@@ -1,0 +1,70 @@
+name: "Bug report / بلاغ خطأ"
+description: "Something failed in pi-arabic or the companion. Rendering issues belong on the terminal form. عطل في pi-arabic أو الإضافة. مشاكل العرض لها نموذج الطرفية."
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Synthetic text only.** Never paste API keys, credentials, private prompts, or session files.
+
+        **نص تجريبي فقط.** لا تلصق مفاتيح API أو بيانات دخول أو برومبتات خاصة أو ملفات جلسات.
+
+        For how Arabic renders in a terminal, use the terminal compatibility form instead of this one.
+        لوصف عرض العربي في طرفية، استخدم نموذج توافق الطرفية بدل هذا النموذج.
+  - type: checkboxes
+    id: synthetic
+    attributes:
+      label: "Safety / أمان البلاغ"
+      description: "Required before the report can be submitted. مطلوب قبل إرسال البلاغ."
+      options:
+        - label: "Synthetic text only: no API keys, credentials, private prompts, or session files. / نص تجريبي فقط: بلا مفاتيح أو بيانات دخول أو برومبتات خاصة أو ملفات جلسات."
+          required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "What happened? / شنو صار؟"
+      description: "What you did, what you expected, and what you saw. Use a synthetic phrase such as السَّلَامُ عَلَيْكُمْ. شنو سويت، شنو توقعت، وشنو طلع. استخدم جملة تجريبية."
+      placeholder: "Ran /arabic doctor and the sample line did not include the Arabic letters."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps / خطوات إعادة المشكلة"
+      description: "Short steps. No private prompts. خطوات قصيرة. بلا برومبتات خاصة."
+      placeholder: |
+        1. pi-arabic
+        2. /arabic on
+        3. Restart pi-arabic
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "pi-arabic version / نسخة pi-arabic"
+      description: "Output of `pi-arabic --version`, or say you are on stock Pi with the companion only. ناتج `pi-arabic --version`، أو اذكر أنك على Pi العادي مع الإضافة فقط."
+      placeholder: "1.0.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "OS, terminal, shell / النظام والطرفية والشل"
+      description: "Example: Windows 11, Windows Terminal 1.24, PowerShell. مثال: Windows 11 وWindows Terminal 1.24 وPowerShell."
+      placeholder: "Windows 11, Windows Terminal 1.24, PowerShell"
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "Output of /arabic doctor / ناتج /arabic doctor"
+      description: "Paste the command output. Remove anything that is not the diagnostic text. الصق ناتج الأمر. شيل أي شيء غير نص الفحص."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Anything else / أي شيء ثاني"
+      description: "Optional. Still synthetic text only. اختياري. نص تجريبي فقط."
+    validations:
+      required: false

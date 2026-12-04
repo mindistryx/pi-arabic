@@ -41,8 +41,9 @@ try {
   const dependencies = Object.fromEntries(['jiti', 'quickjs-wasi'].map((name) => [name, upstream.dependencies[name]]));
   writeFileSync(join(staging, 'package.json'), format({
     name: '@mindistryx/pi-arabic-runtime', version: metadata.version, type: 'module', author: metadata.author,
-    description: 'Version-pinned Pi Coding Agent runtime with Arabic terminal rendering', license: 'MIT',
-    repository: metadata.repository, engines: metadata.engines, bin: { 'pi-arabic': './launcher.mjs' }, dependencies,
+    description: 'Pi Coding Agent with Arabic and RTL terminal rendering: provides the pi-arabic command alongside normal pi (pinned to Pi 1.8.0)', license: 'MIT',
+    keywords: ['pi-coding-agent', 'arabic', 'rtl', 'bidi', 'terminal', 'tui'],
+    homepage: metadata.homepage, bugs: metadata.bugs, repository: metadata.repository, engines: metadata.engines, bin: { 'pi-arabic': './launcher.mjs' }, dependencies,
     files: ['launcher.mjs', 'arguments.mjs', 'extension', 'pi', 'licenses', 'THIRD-PARTY-NOTICES.md'],
     optionalDependencies: { '@silvia-odwyer/photon-node': upstream.dependencies['@silvia-odwyer/photon-node'] },
     publishConfig: { access: 'public' },

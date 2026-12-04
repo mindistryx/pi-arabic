@@ -46,7 +46,7 @@ jobs:
       - run: |
           npm run build:runtime -- "$RUNNER_TEMP/upstream"
           npm pack --ignore-scripts --pack-destination artifacts
-          npm install --prefix "$RUNNER_TEMP/isolated" --ignore-scripts ./artifacts/mindistryx-pi-arabic-runtime-1.0.0.tgz
+          npm install --prefix "$RUNNER_TEMP/isolated" --ignore-scripts ./artifacts/mindistryx-pi-arabic-runtime-*.tgz
           launcher="$RUNNER_TEMP/isolated/node_modules/@mindistryx/pi-arabic-runtime/launcher.mjs"
           node "$launcher" --version
           bash test/tmux-smoke.sh "$launcher"

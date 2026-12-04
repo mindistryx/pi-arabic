@@ -1,0 +1,118 @@
+name: "Terminal compatibility / توافق الطرفية"
+description: "Report how the synthetic Arabic samples render in your terminal. تقرير عن ظهور الجمل العربية التجريبية في طرفيتك."
+title: "[Terminal]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Synthetic text only.** Never paste API keys, credentials, private prompts, or session files.
+
+        **نص تجريبي فقط.** لا تلصق مفاتيح API أو بيانات دخول أو برومبتات خاصة أو ملفات جلسات.
+
+        Installing only the `pi-arabic` extension does not enable Arabic rendering on stock Pi. These reports are for the `pi-arabic` command from `@mindistryx/pi-arabic-runtime`.
+
+        تثبيت إضافة `pi-arabic` وحدها ما يفعّل عرض العربي على Pi العادي. هذا النموذج لأمر `pi-arabic` من حزمة التشغيل.
+  - type: checkboxes
+    id: synthetic
+    attributes:
+      label: "Safety / أمان البلاغ"
+      description: "Required before the report can be submitted. مطلوب قبل إرسال البلاغ."
+      options:
+        - label: "Synthetic text only: no API keys, credentials, private prompts, or session files. / نص تجريبي فقط: بلا مفاتيح أو بيانات دخول أو برومبتات خاصة أو ملفات جلسات."
+          required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: "OS / نظام التشغيل"
+      description: "The operating system where pi-arabic ran. النظام اللي اشتغل عليه pi-arabic."
+      options:
+        - "Windows"
+        - "Linux"
+        - "macOS"
+        - "Other / غير ذلك"
+    validations:
+      required: true
+  - type: input
+    id: terminal
+    attributes:
+      label: "Terminal name and version / اسم الطرفية ونسختها"
+      description: "Example: Windows Terminal 1.24. مثال: Windows Terminal 1.24."
+      placeholder: "Windows Terminal 1.24"
+    validations:
+      required: true
+  - type: input
+    id: shell
+    attributes:
+      label: "Shell / الشل"
+      description: "Example: Windows PowerShell, bash, zsh. مثال: Windows PowerShell أو bash أو zsh."
+      placeholder: "Windows PowerShell"
+    validations:
+      required: true
+  - type: dropdown
+    id: nesting
+    attributes:
+      label: "Inside tmux, SSH, or WSL? / داخل tmux أو SSH أو WSL؟"
+      description: "Pick the closest case. If more than one applies, choose that option and explain in the notes. اختر الأقرب. إذا أكثر من واحد، اختر ذلك واشرح في الملاحظات."
+      options:
+        - "No / لا"
+        - "tmux"
+        - "SSH"
+        - "WSL"
+        - "More than one (explain below) / أكثر من واحد (وضّح تحت)"
+    validations:
+      required: true
+  - type: input
+    id: font
+    attributes:
+      label: "Font / الخط"
+      description: "The terminal font name. A font name does not prove shaping or BiDi. اسم خط الطرفية. الاسم وحده ما يثبت التشكيل أو الاتجاه."
+      placeholder: "Cascadia Mono"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "pi-arabic version / نسخة pi-arabic"
+      description: "Output of `pi-arabic --version`. ناتج الأمر `pi-arabic --version`."
+      placeholder: "1.0.0-beta.1"
+    validations:
+      required: true
+  - type: textarea
+    id: mode
+    attributes:
+      label: "Pi mode from /arabic status / وضع Pi من /arabic status"
+      description: "Paste the /arabic status text. On stock Pi this says diagnostic commands only, which means rendering is off. الصق نص /arabic status. على Pi العادي يقول إن الأوامر للفحص فقط، يعني العرض مو شغال."
+      placeholder: "Pi 1.8.0 (Pi Arabic runtime)"
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "Output of /arabic doctor / ناتج /arabic doctor"
+      description: "Paste the command output, including the Arabic sample. الصق ناتج الأمر، بما فيه الجملة العربية."
+    validations:
+      required: true
+  - type: checkboxes
+    id: samples
+    attributes:
+      label: "Which sample lines render correctly? / أي الجمل التجريبية تظهر بشكل صحيح؟"
+      description: "Check the lines that look right. Leave a line unchecked if it is disconnected, reversed, or missing. علّم الجمل الصحيحة. خلّ الجملة بدون علامة إذا كانت متقطعة أو معكوسة أو ناقصة."
+      options:
+        - label: "السَّلَامُ عَلَيْكُمْ"
+        - label: "المسار هو /src/components/terminal.ts"
+        - label: "گول لي شنو المشكلة وشلون نحلها؟"
+        - label: "A line with v1.2.0, an emoji, a hyperlink, a table, and fenced code / سطر فيه v1.2.0 وإيموجي ورابط وجدول وكود"
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot / لقطة شاشة"
+      description: "Attach a screenshot of the synthetic samples, or paste a link. No real prompts, notifications, filenames, or session files. أرفق لقطة للجمل التجريبية أو الصق رابطاً. بلا برومبتات حقيقية أو إشعارات أو أسماء ملفات أو جلسات."
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: "What looked wrong / شنو طلع غلط"
+      description: "Optional detail for the lines you did not check. اختياري، للجمل اللي ما علّمتها."
+    validations:
+      required: false

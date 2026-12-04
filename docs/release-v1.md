@@ -1,22 +1,92 @@
-# Pi Arabic 1.0.0 — release candidate
+# Pi Arabic 1.0.0-beta.1 — public beta
 
-**Proposed owner:** MindistryX · **License:** MIT · **Runtime base:** Pi 1.8.0 (`867444aa64f64a5dd69efe74a620530fa5fd37ea`). This is a local candidate, not a published release.
+**Owner:** MindistryX · **License:** MIT · **Runtime base:** Pi 1.8.0 (`867444aa64f64a5dd69efe74a620530fa5fd37ea`)
 
-## Artifacts
+## What it is
 
-- `pi-arabic-1.0.0.tgz`: companion extension for stock Pi.
-- `mindistryx-pi-arabic-runtime-1.0.0.tgz`: installable, isolated Node runtime with full Arabic rendering and built-in companion commands.
-- `SHA256SUMS`: compare with `sha256sum -c SHA256SUMS` or PowerShell `Get-FileHash -Algorithm SHA256 <archive>`.
-- [Compatibility](compatibility.md), [before](media/before.png), [after](media/after.png), [demo](media/demo.gif), [English/Arabic announcements](announcements.md), and [upstream draft](upstream-proposal.md).
+Pi Arabic makes Arabic readable in Pi Coding Agent’s terminal and keeps the original Unicode for the model, history, tools, and session files.
 
-## Security and privacy
+This beta has two packages, and they are not substitutes:
 
-The npm registry reported Pi 1.8.0 as stable. It drops the critical/high findings observed in the previous stock 1.6.1 deployment. Stock 1.8.0's production npm closure still reported two moderate entries relating to `@stablelib/ed25519` and its dependent `standardwebhooks`; this candidate does not claim to fix them. The companion production install and the runtime's external production dependencies had zero registry audit entries; that does **not** audit the bundled upstream dependency closure. Audit the upstream lock for every port. No telemetry or provider hooks were added to the extension; fixture instrumentation is not shipped as runtime code.
+- `@mindistryx/pi-arabic-runtime` provides the `pi-arabic` command. This is the program that renders Arabic. It does not replace or modify `pi`. It is pinned to Pi 1.8.0, includes `/arabic`, and blocks Pi self-update.
+- `pi-arabic` is a stock Pi extension for preferences and diagnostics. **Installing only that extension does not enable Arabic rendering on stock Pi.**
 
-## Publication checklist — do not execute before approval
+## Install
 
-1. Obtain MindistryX's explicit approval for owner/repository, npm name and scope, public content, and accepted compatibility/security limitations. Check the two names again in npm; an E404 is not a reservation or proof of organization permissions.
-2. Create the public repo, push reviewed contents, and create `v1.0.0`. Attach both verified archives and `SHA256SUMS` to the release. Do not replace an already published version's bytes; issue a new version instead. Enable private vulnerability reporting and branch protection.
-3. Publish the companion to npm with the `pi-package` keyword retained. The current Pi package docs identify that keyword as the package-gallery discovery mechanism. Publish the scoped runtime only if the organization has the scope, or keep it a GitHub release asset. It should not carry `pi-package` because it is not a stock extension.
-4. Validate fresh public installation for all URLs **after** publication and before announcements. `pi install npm:pi-arabic` and `pi install git:github.com/MindistryX/pi-arabic@v1.0.0` were exercised with a loopback registry and a locally substituted tagged Git repository, not on a public endpoint. The full RTL path remains the separate archive in the README. Check that the gallery listing clearly says so.
-5. Send whichever of the bilingual announcement drafts you choose. For upstream, obtain the maintainer's `lgtm` first, start with the input fix, and discuss rendering hooks separately. No issue or PR has been opened.
+Node.js 22.19 or newer (npm included), and any terminal font with Arabic coverage.
+
+```sh
+npm install -g @mindistryx/pi-arabic-runtime@beta
+pi-arabic
+```
+
+Same arguments as `pi`, and the same profile, providers, logins, models, settings, skills, extensions, and sessions. Normal `pi` keeps working. Optional test profile: `pi-arabic --agent-dir ./arabic-test-profile`.
+
+Update with `npm install -g @mindistryx/pi-arabic-runtime@beta`. Roll back with `npm install -g @mindistryx/pi-arabic-runtime@1.0.0-beta.1`. Run `pi` at any time. Uninstall with `npm uninstall -g @mindistryx/pi-arabic-runtime` (optional: delete `pi-arabic.json` from the Pi profile, default `~/.pi/agent/`).
+
+Optional diagnostics on stock Pi, which do **not** turn on rendering: `pi install npm:pi-arabic@beta`, remove with `pi remove npm:pi-arabic`. From GitHub: `pi install git:github.com/MindistryX/pi-arabic@v1.0.0-beta.1`.
+
+Offline: download `mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz` and `SHA256SUMS` from this release, verify (`sha256sum -c SHA256SUMS`, or PowerShell `Get-FileHash -Algorithm SHA256`), then `npm install -g ./mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz`.
+
+Full steps: [install.md](install.md). npm: <https://www.npmjs.com/package/@mindistryx/pi-arabic-runtime> and <https://www.npmjs.com/package/pi-arabic>. Repository: <https://github.com/MindistryX/pi-arabic>.
+
+## What was tested
+
+- Windows Terminal 1.24 + Windows PowerShell (interactive, real).
+- Linux (Debian) in tmux, regular and fullscreen modes.
+- Narrow and wide layouts.
+- xterm.js headless.
+
+Details and the visual checks are in [compatibility.md](compatibility.md). [Before](media/before.png) · [After](media/after.png) · [Short demo](media/demo.gif).
+
+## What was not tested
+
+- VS Code integrated terminal (blocked).
+- WSL.
+- macOS.
+- SSH.
+- Graphical Linux terminals other than via tmux capture.
+
+Persian, Urdu, and Hebrew are not declared supported. Mixed Hebrew appears in Unicode test vectors only.
+
+## Known limitations
+
+- Covers Arabic prompts and streamed output, mixed code, paths, and versions, Iraqi Arabic letters and common diacritics, Markdown, logical message copy, and fullscreen transcript selection. Original text still goes to the provider, history, tools, and session files.
+- The fallback uses one terminal cell per Arabic letter where possible, not full OpenType shaping or lam–alef ligature compaction. Soft wraps retain base direction, not arbitrary embeddings across rows. RTL order is automatic. Layout chrome stays in Pi’s existing grid, so paragraphs are not globally right-aligned.
+- Terminal-owned selection in regular mode can copy visual cells. Use Pi’s Copy Last Message or fullscreen transcript selection. Third-party editors that draw or position their own cursors may behave differently.
+- A mode applies after you restart `pi-arabic`. `PI_TUI_BIDI` overrides the saved mode. Auto-detection is a heuristic, not a glyph probe.
+
+## Security
+
+Summary of [security-audit.md](security-audit.md):
+
+- The extension has no telemetry, no network calls, no credential access, and no provider, tool, or message hooks. It writes `pi-arabic.json` only when you change `/arabic` mode. External dependency audits of both packages reported 0 vulnerabilities.
+- GHSA-x3ff-w252-2g7j (Ed25519 malleability via an unpinned stock Pi install) is not present in the runtime bundle. No action needed.
+- GHSA-37g9-w4hg-h9qr / CVE-2026-140009 (`ws` below 8.23.0) was in the bundled closure at `ws` 8.21.0 and is fixed by an npm override to `ws` 8.23.1. After that fix, `npm audit --omit=dev` on the bundled closure reports 0 vulnerabilities. Stock Pi 1.8.0 is still affected upstream; we will report it to the upstream maintainers.
+
+Report vulnerabilities in private. See [SECURITY.md](../SECURITY.md): GitHub Security tab → “Report a vulnerability”.
+
+## Checksums
+
+`mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz` is published with `SHA256SUMS` on this release. Compare with `sha256sum -c SHA256SUMS`, or in PowerShell `Get-FileHash -Algorithm SHA256`.
+
+Runtime archive SHA-256: `6eaa52a75ef776ba89311c24dfbe940eb28a3fe8c31bc5144d86a6050bdffdf6`. The companion archive's checksum is in `SHA256SUMS` on the release page.
+
+## Report a problem
+
+Use synthetic text only. Never paste API keys, credentials, private prompts, or session files.
+
+- [Bug report](https://github.com/MindistryX/pi-arabic/issues/new?template=bug_report.yml)
+- [Terminal compatibility](https://github.com/MindistryX/pi-arabic/issues/new?template=terminal_compatibility.yml) — OS, terminal, shell, tmux/SSH/WSL, font, version, `/arabic status`, `/arabic doctor`, and which sample lines render
+- [Feature request](https://github.com/MindistryX/pi-arabic/issues/new?template=feature_request.yml)
+
+Blank issues are disabled. The forms live in `.github/ISSUE_TEMPLATE/`.
+
+## Path to stable 1.0.0
+
+Not done in this beta:
+
+- Wider terminal testing, including the VS Code integrated terminal, macOS, WSL, and SSH.
+- Community feedback, especially terminal reports on the compatibility form.
+- The upstream discussion in [upstream-proposal.md](upstream-proposal.md). No pull request will be opened until a Pi maintainer replies `lgtm`.
+- Trusted publishing with provenance.
