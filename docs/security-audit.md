@@ -57,7 +57,9 @@ Scanned with gitleaks (`dir` and `git` modes, redacted output):
 `mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz`, as published with `SHA256SUMS` on release `v1.0.0-beta.1`:
 
 ```
-4480f430ccf264cf45d39f9484882488d41f867d3d59320382430ee866c63132  mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz
+5ad823247a60474994e0771ce46cb91b2c8791e56b11057e18bd9ca28e874b23  mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz
 ```
 
 The `pi-arabic-1.0.0-beta.1.tgz` companion archive contains this document, so its checksum is listed only in the release's `SHA256SUMS` file. npm also publishes an integrity hash for each package version (`npm view <package>@1.0.0-beta.1 dist.integrity`).
+
+The published archives are the ones built by this repository's GitHub Actions CI on Linux from the tagged source. A local Windows build of the same commit produces byte-identical file contents; only seven Unix executable bits differ, because Windows does not record them, so its archive checksum differs.
