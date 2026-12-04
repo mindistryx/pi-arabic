@@ -1,0 +1,6 @@
+{"scenario":"English","frames":100,"writes":200,"bytes":18157,"lostKeys":0,"wallMs":1500.5723,"p50Ms":15.367300000000114,"p95Ms":16.173299999999927,"cpuMs":156,"rssMiB":77.62109375}
+{"scenario":"short Arabic","frames":100,"writes":200,"bytes":26716,"lostKeys":0,"wallMs":1485.0396,"p50Ms":15.4375,"p95Ms":16.057800000000043,"cpuMs":31,"rssMiB":80.53125}
+{"scenario":"long Arabic","frames":100,"writes":200,"bytes":28222,"lostKeys":0,"wallMs":1450.4467,"p50Ms":15.319000000000415,"p95Ms":16.039600000000064,"cpuMs":46,"rssMiB":87.64453125}
+{"scenario":"mixed stream","frames":100,"writes":200,"bytes":29926,"lostKeys":0,"wallMs":1485.3070000000007,"p50Ms":15.414300000000367,"p95Ms":16.27509999999984,"cpuMs":109,"rssMiB":88.54296875}
+{"scenario":"large history","frames":100,"writes":200,"bytes":29926,"lostKeys":0,"wallMs":1447.4305999999997,"p50Ms":15.237900000000081,"p95Ms":16.098300000000563,"cpuMs":140,"rssMiB":97.17578125}
+{"scenario":"resizing","frames":100,"writes":200,"bytes":45161,"lostKeys":0,"wallMs":1473.1337000000003,"p50Ms":15.291199999999662,"p95Ms":16.17540000000008,"cpuMs":15,"rssMiB":102.51171875}

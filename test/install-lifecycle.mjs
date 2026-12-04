@@ -10,6 +10,7 @@ import { pathToFileURL } from 'node:url';
 
 const [piCli, tarball, repo] = process.argv.slice(2).map((path) => resolve(path));
 if (!piCli || !tarball || !repo) throw new Error('Usage: node test/install-lifecycle.mjs <stock Pi CLI> <extension.tgz> <local package>');
+const version = JSON.parse(await readFile(join(repo, 'package.json'), 'utf8')).version;
 const base = await mkdtemp(join(tmpdir(), 'pi-arabic-install-'));
 const profile = join(base, 'agent');
 const archive = await readFile(tarball);
@@ -21,7 +22,7 @@ const server = createServer((request, response) => {
   if (request.url !== '/pi-arabic') { response.statusCode = 404; return response.end(); }
   const baseUrl = `http://127.0.0.1:${server.address().port}`;
   response.setHeader('Content-Type', 'application/json');
-  return response.end(JSON.stringify({ name: 'pi-arabic', 'dist-tags': { beta: '1.0.0-beta.1', latest: '1.0.0-beta.1' }, versions: { '1.0.0-beta.1': selection('1.0.0-beta.1', baseUrl) } }));
+  return response.end(JSON.stringify({ name: 'pi-arabic', 'dist-tags': { beta: version, latest: version }, versions: { [version]: selection(version, baseUrl) } }));
 });
 try {
   await mkdir(profile);
@@ -37,7 +38,7 @@ try {
   git('init');
   git('add', 'package.json', 'package-lock.json', 'src');
   git('commit', '-m', 'Build package install fixture');
-  git('tag', 'v1.0.0-beta.1');
+  git('tag', `v${version}`);
   const env = { ...process.env, HOME: base, USERPROFILE: base, PI_CODING_AGENT_DIR: profile, PI_SKIP_VERSION_CHECK: '1',
     GIT_CONFIG_NOSYSTEM: '1', GIT_CONFIG_COUNT: '1',
     GIT_CONFIG_KEY_0: `url.${pathToFileURL(gitSource).href}.insteadOf`, GIT_CONFIG_VALUE_0: 'https://github.com/MindistryX/pi-arabic',
@@ -59,7 +60,7 @@ try {
   await run('update', '--extensions');
   await run('remove', 'npm:pi-arabic');
   assert.doesNotMatch(await run('list'), /npm:pi-arabic/);
-  const gitReference = 'git:github.com/MindistryX/pi-arabic@v1.0.0-beta.1';
+  const gitReference = `git:github.com/MindistryX/pi-arabic@v${version}`;
   await run('install', gitReference);
   assert.match(await run('list'), /git:github\.com\/MindistryX\/pi-arabic@v1\.0\.0/i);
   await run('remove', gitReference);

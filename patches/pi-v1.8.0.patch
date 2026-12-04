@@ -582,10 +582,10 @@ index 0000000..122038a
 +}
 diff --git a/packages/tui/src/bidi-terminal.ts b/packages/tui/src/bidi-terminal.ts
 new file mode 100644
-index 0000000..cea876a
+index 0000000..2a5542d
 --- /dev/null
 +++ b/packages/tui/src/bidi-terminal.ts
-@@ -0,0 +1,241 @@
+@@ -0,0 +1,251 @@
 +import { type BidiCell, layoutBidi, needsBidi, paragraphDirection, useVisualBidi } from "./bidi-layout.ts";
 +import { CURSOR_MARKER } from "./tui.ts";
 +import {
@@ -813,6 +813,7 @@ index 0000000..cea876a
 +/** Bounded memoization prevents re-shaping completed Arabic rows on every streaming frame. */
 +export class BidiRowCache {
 +	private readonly rows = new Map<string, string>();
++	private cachedUnits = 0;
 +
 +	render(line: string): string {
 +		if (!hasBidiRow(line)) return line;
@@ -821,8 +822,17 @@ index 0000000..cea876a
 +		if (cached !== undefined) return cached;
 +		const rendered = layoutTerminalRow(line)?.text ?? stripBidiMarkers(line);
 +		if (line.length < 4096) {
-+			if (this.rows.size >= 512) this.rows.delete(this.rows.keys().next().value!);
++			// Avoid cycling the whole cache on ordinary 600-row histories. Bound
++			// retained text as well as entries so large ANSI runs cannot grow it.
++			const units = line.length + rendered.length;
++			if (units > 1_048_576) return rendered;
++			while (this.rows.size >= 1024 || this.cachedUnits + units > 1_048_576) {
++				const first = this.rows.keys().next().value!;
++				this.cachedUnits -= first.length + this.rows.get(first)!.length;
++				this.rows.delete(first);
++			}
 +			this.rows.set(line, rendered);
++			this.cachedUnits += units;
 +		}
 +		return rendered;
 +	}
@@ -1740,10 +1750,10 @@ index 0000000..47f2364
 +});
 diff --git a/packages/tui/test/paragraph-alignment.test.ts b/packages/tui/test/paragraph-alignment.test.ts
 new file mode 100644
-index 0000000..db4ab83
+index 0000000..2895148
 --- /dev/null
 +++ b/packages/tui/test/paragraph-alignment.test.ts
-@@ -0,0 +1,59 @@
+@@ -0,0 +1,94 @@
 +import assert from "node:assert/strict";
 +import { test } from "node:test";
 +import { copyBidiCells } from "../src/bidi-layout.ts";
@@ -1782,6 +1792,41 @@ index 0000000..db4ab83
 +		}
 +	});
 +}
++
++test("changing the edge does not reverse English or unshape Arabic", () => {
++	try {
++		process.env.PI_TUI_ALIGN = "right";
++		const english = layoutTerminalRow(new Text("Pi 1.8", 0, 0).render(10)[0]!)!;
++		assert.equal(english.text, "    Pi 1.8");
++		process.env.PI_TUI_ALIGN = "left";
++		const arabic = layoutTerminalRow(new Text("بت", 0, 0).render(7)[0]!)!;
++		assert.equal(arabic.text, "\uFE96\uFE91     ");
++	} finally {
++		delete process.env.PI_TUI_ALIGN;
++	}
++});
++
++test("a fullscreen drag over aligned Arabic copies logical letters, not fill", async () => {
++	const terminal = new VirtualTerminal(30, 12);
++	let copied = "";
++	const screen = new TuiAltScreen(terminal, undefined, undefined, {
++		copySelection: async (text) => {
++			copied = text;
++			return true;
++		},
++	});
++	screen.addChild(new Text("مرحبا", 0, 0));
++	screen.start();
++	try {
++		await terminal.waitForRender();
++		terminal.sendInput("\x1b[<0;25;1M");
++		terminal.sendInput("\x1b[<32;30;1M");
++		terminal.sendInput("\x1b[<0;30;1m");
++		assert.equal(copied, "مرحبا");
++	} finally {
++		screen.stop();
++	}
++});
 +
 +test("auto moves only layout padding; the logical row and Pi copy stay logical", () => {
 +	const logical = "مرحبا";
