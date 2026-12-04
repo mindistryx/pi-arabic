@@ -57,4 +57,10 @@ cp -R "$catalog/package/dist/providers/data/." packages/ai/src/providers/data/
 npm run build:offline
 npm run build:daemon --workspace packages/env
 npm run check
-./test.sh
+# Every Arabic change lives in packages/tui. Pi's own CI splits the full suite across parallel jobs;
+# set PI_ARABIC_FULL_SUITE=1 to run upstream's complete isolated runner (./test.sh) as well.
+if [ "${PI_ARABIC_FULL_SUITE:-0}" = 1 ]; then
+  ./test.sh
+else
+  env -i PATH="$PATH" HOME="$(mktemp -d)" LANG=C TZ=UTC PI_NO_LOCAL_LLM=1 CI="${CI-}"     npm run test --workspace packages/tui
+fi
