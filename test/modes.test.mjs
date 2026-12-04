@@ -34,13 +34,14 @@ test('commands report unsupported stock Pi, do not write on diagnostics, and per
   const directory = await profile(t);
   const host = { directory, version: '1.8.0', patched: false, env: {} };
   assert.match((await runCommand('status', host)).text, /stock Pi/i);
+  assert.match((await runCommand('status', host)).text, /npm install -g @mindistryx\/pi-arabic-runtime@beta/);
   assert.match((await runCommand('doctor', host)).text, /cannot query.*font/i);
   await assert.rejects(readFile(join(directory, 'pi-arabic.json')), { code: 'ENOENT' });
-  assert.match((await runCommand('on', host)).text, /side-by-side/i);
+  assert.match((await runCommand('on', host)).text, /then run pi-arabic/);
   assert.equal(await readMode(directory), 'visual');
   const patched = { ...host, patched: true, env: { PI_TUI_BIDI: 'visual', WT_SESSION: 'not-printed' } };
   assert.match((await runCommand('off', patched)).text, /restart/i);
   assert.equal(await readMode(directory), 'off');
   assert.match((await runCommand('nonsense', patched)).text, /Usage/);
-  assert.doesNotMatch((await runCommand('status', patched)).text, /not-printed/);
+  assert.doesNotMatch((await runCommand('status', patched)).text, /not-printed|npm install/);
 });

@@ -1,6 +1,6 @@
 {
   "name": "pi-arabic",
-  "version": "1.0.0",
+  "version": "1.0.0-beta.1",
   "description": "Arabic and RTL controls and diagnostics for Pi Coding Agent. Full rendering uses the separate Pi Arabic runtime.",
   "type": "module",
   "license": "MIT",

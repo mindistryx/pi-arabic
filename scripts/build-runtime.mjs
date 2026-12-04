@@ -67,17 +67,36 @@ function collectNotices(source, staging) {
   // The upstream package lock identifies the production dependency closure. Copy available
   // licenses from the matching workspace install, conservatively including unbundled packages.
   const lock = json(join(source, 'packages/coding-agent/install-lock/package-lock.json'));
+  // Some packages publish no license file. Ship the license text they declare, attributed to their author.
+  cpSync(join(source, 'node_modules/@aws-sdk/core/LICENSE'), join(target, 'Apache-2.0.txt'));
+  const mitText = readFileSync(join(source, 'LICENSE'), 'utf8').replace(/^Copyright.*$/m, '').replace(/^MIT License\s*/, '').trimStart();
   const index = [];
   for (const [path, entry] of Object.entries(lock.packages)) {
     if (!path || entry.link) continue;
     const name = path.split('node_modules/').at(-1);
     const location = [join(source, path), join(source, 'packages/coding-agent', path)].find((candidate) =>
       existsSync(join(candidate, 'package.json')) && json(join(candidate, 'package.json')).version === entry.version);
-    if (!location) continue;
+    if (!location) throw new Error(`Cannot locate ${name}@${entry.version} to collect its license`);
     const id = `${name.replace(/[^\w.-]/g, '_')}-${entry.version}`;
-    const files = readdirSync(location, { withFileTypes: true }).filter((file) => file.isFile() && /^(licen[cs]e|copying|notice)(\.|$)/i.test(file.name));
+    const files = readdirSync(location, { withFileTypes: true }).filter((file) => file.isFile() && /^(licen[cs]e|copying|notice)([.-]|$)/i.test(file.name));
     for (const file of files) cpSync(join(location, file.name), join(target, `${id}-${file.name}`));
-    index.push({ name, version: entry.version, license: entry.license ?? json(join(location, 'package.json')).license ?? '', files: files.map((file) => `${id}-${file.name}`) });
+    const metadata = json(join(location, 'package.json'));
+    const license = entry.license ?? metadata.license ?? '';
+    const names = files.map((file) => `${id}-${file.name}`);
+    if (names.length === 0) names.push(generatedNotice(target, id, name, license, metadata, mitText));
+    index.push({ name, version: entry.version, license, files: names });
   }
   writeFileSync(join(target, 'dependency-index.json'), format(index));
+}
+
+function generatedNotice(target, id, name, license, metadata, mitText) {
+  if (name.startsWith('@earendil-works/')) return 'upstream-pi.MIT.txt';
+  if (license === 'Apache-2.0') return 'Apache-2.0.txt';
+  if (license !== 'MIT') throw new Error(`${name} has no license file and an unhandled license: ${license}`);
+  const author = typeof metadata.author === 'string' ? metadata.author : metadata.author?.name;
+  if (!author) throw new Error(`${name} has no license file and no author for its MIT notice`);
+  const repository = typeof metadata.repository === 'string' ? metadata.repository : metadata.repository?.url ?? '';
+  const file = `${id}-LICENSE.generated.txt`;
+  writeFileSync(join(target, file), `MIT License (declared in package.json; the published package has no license file)\nPackage: ${name}@${metadata.version} ${repository}\n\nCopyright (c) ${author}\n\n${mitText}`);
+  return file;
 }
