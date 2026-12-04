@@ -1,5 +1,7 @@
 # Pi Arabic
 
+**Beta 2 development branch — not published.** The npm commands below still install Beta 1. See the [typography investigation, pixels and review gates](docs/typography/report.md). A reading-only graphical fallback is available in the candidate: `/arabic read reply.html` explicitly saves the last visible assistant text in a new local file. Open it in your browser; it does not edit, execute or upload anything. Delete it afterwards, especially in a shared or synced workspace.
+
 **Readable Arabic in Pi Coding Agent’s terminal, with the original Unicode preserved.** A free, MIT-licensed project by MindistryX. Public beta **1.0.0-beta.1**. [اقرأ بالعربي](README.ar.md).
 
 ![Pi Arabic rendering a mixed Arabic reply in Windows Terminal](docs/media/after.png)

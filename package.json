@@ -1,20 +1,45 @@
 {
   "name": "pi-arabic",
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0-beta.2",
   "description": "Arabic/RTL diagnostics and /arabic commands for Pi Coding Agent. Arabic rendering itself needs the pi-arabic command from @mindistryx/pi-arabic-runtime.",
   "type": "module",
   "license": "MIT",
   "author": "MindistryX",
-  "repository": { "type": "git", "url": "git+https://github.com/MindistryX/pi-arabic.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MindistryX/pi-arabic.git"
+  },
   "homepage": "https://github.com/MindistryX/pi-arabic#readme",
-  "bugs": { "url": "https://github.com/MindistryX/pi-arabic/issues" },
-  "keywords": ["pi-package", "pi-coding-agent", "arabic", "bidi", "rtl", "tui"],
-  "engines": { "node": ">=22.19.0" },
-  "pi": { "extensions": ["./src/extension.mjs"] },
-  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "@earendil-works/pi-tui": "*" },
+  "bugs": {
+    "url": "https://github.com/MindistryX/pi-arabic/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "arabic",
+    "bidi",
+    "rtl",
+    "tui"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": [
+      "./src/extension.mjs"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
   "peerDependenciesMeta": {
-    "@earendil-works/pi-coding-agent": { "optional": true },
-    "@earendil-works/pi-tui": { "optional": true }
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    },
+    "@earendil-works/pi-tui": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "1.8.0",
@@ -22,11 +47,23 @@
     "@types/node": "22.19.19",
     "typescript": "7.0.2"
   },
-  "files": ["src", "docs", "licenses", "README.ar.md", "CONTRIBUTING.md", "LICENSE", "THIRD-PARTY-NOTICES.md", "SECURITY.md", "CHANGELOG.md"],
+  "files": [
+    "src",
+    "docs",
+    "licenses",
+    "README.ar.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "check": "tsc --noEmit",
     "test": "node --test test/*.test.mjs",
     "build:runtime": "node scripts/build-runtime.mjs"
   },
-  "publishConfig": { "access": "public" }
+  "publishConfig": {
+    "access": "public"
+  }
 }

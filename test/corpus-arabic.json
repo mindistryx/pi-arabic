@@ -1,0 +1,672 @@
+{
+  "name": "pi-arabic authored corpus",
+  "purpose": "Synthetic Arabic and mixed samples for layout QA and the typography benchmark. These strings are not Unicode conformance vectors and they are not copied from user sessions.",
+  "samples": [
+    {"id":"owner-01","category":"greetings","text":"مرحبا، شلونك اليوم؟"},
+    {"id":"owner-02","category":"greetings","text":"السلام عليكم ورحمة الله وبركاته."},
+    {"id":"owner-03","category":"shadda","text":"السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ."},
+    {"id":"owner-04","category":"lam-alef","text":"لا، لأ، لإ، لآ."},
+    {"id":"owner-05","category":"iraqi-letters","text":"گول لي شنو المشكلة وشلون نحلها؟"},
+    {"id":"owner-06","category":"mixed","text":"أستخدم Python وTypeScript لتطوير المشروع."},
+    {"id":"owner-07","category":"mixed","text":"الإصدار v1.2.0 يحتوي على 150 مشكلة."},
+    {"id":"owner-08","category":"paths","text":"المسار هو C:\\Projects\\app\\src\\main.ts"},
+    {"id":"owner-09","category":"mixed","text":"افتح الملف ثم نفذ npm install."},
+    {"id":"owner-10","category":"mixed","text":"السعر ١٥٠ دولار، والإصدار 2.5."},
+    {"id":"owner-11","category":"emoji","text":"نتائج الاختبار: 100% ✅"},
+    {
+      "id": "greet-01",
+      "category": "greetings",
+      "text": "السلام عليكم"
+    },
+    {
+      "id": "greet-02",
+      "category": "greetings",
+      "text": "وعليكم السلام ورحمة الله"
+    },
+    {
+      "id": "greet-03",
+      "category": "greetings",
+      "text": "صباح الخير، كيف نامت؟"
+    },
+    {
+      "id": "greet-04",
+      "category": "greetings",
+      "text": "مساء النور يا أصدقاء"
+    },
+    {
+      "id": "greet-05",
+      "category": "greetings",
+      "text": "أهلًا وسهلًا بك في المشروع"
+    },
+    {
+      "id": "greet-06",
+      "category": "greetings",
+      "text": "شلونك اليوم؟ هواي مشتاقين"
+    },
+    {
+      "id": "greet-07",
+      "category": "greetings",
+      "text": "هلا والله نورت المكان"
+    },
+    {
+      "id": "greet-08",
+      "category": "greetings",
+      "text": "الله بالخير، تفضل ادخل"
+    },
+    {
+      "id": "greet-09",
+      "category": "greetings",
+      "text": "تصبح على خير ونراك غدًا"
+    },
+    {
+      "id": "greet-10",
+      "category": "greetings",
+      "text": "حيّاك الله وبيّاك"
+    },
+    {
+      "id": "iraq-01",
+      "category": "iraqi-letters",
+      "text": "هسه أگدر أخلّص الشغل قبل المغرب"
+    },
+    {
+      "id": "iraq-02",
+      "category": "iraqi-letters",
+      "text": "باچر الصبح نبدي بالدرس"
+    },
+    {
+      "id": "iraq-03",
+      "category": "iraqi-letters",
+      "text": "شكو ماكو، الوضع هواي زين"
+    },
+    {
+      "id": "iraq-04",
+      "category": "iraqi-letters",
+      "text": "گال لي تعال گاع وخلّص الحچي"
+    },
+    {
+      "id": "iraq-05",
+      "category": "iraqi-letters",
+      "text": "اريد چاي بحليب وبدون سكر"
+    },
+    {
+      "id": "iraq-06",
+      "category": "iraqi-letters",
+      "text": "هذا الڤيديو واضح من أول دقيقة"
+    },
+    {
+      "id": "iraq-07",
+      "category": "iraqi-letters",
+      "text": "ليش هيج سويت بالمثال؟"
+    },
+    {
+      "id": "iraq-08",
+      "category": "iraqi-letters",
+      "text": "ماكو مشكلة، پچپچ وياي بهدوء"
+    },
+    {
+      "id": "iraq-09",
+      "category": "iraqi-letters",
+      "text": "الدولاب مال الچاي هناك على اليمين"
+    },
+    {
+      "id": "iraq-10",
+      "category": "iraqi-letters",
+      "text": "أگعد هنا وخلّص قراءة الفقرة"
+    },
+    {
+      "id": "shadda-01",
+      "category": "shadda",
+      "text": "الشَّمس طالعة على السطح"
+    },
+    {
+      "id": "shadda-02",
+      "category": "shadda",
+      "text": "قرأتُ فصلًا عن مُحَمَّد بن جرير"
+    },
+    {
+      "id": "shadda-03",
+      "category": "shadda",
+      "text": "ضع الشَّدَّة على الحرف المضعّف"
+    },
+    {
+      "id": "shadda-04",
+      "category": "shadda",
+      "text": "المُدَرِّس شرح القاعدة مرتين"
+    },
+    {
+      "id": "shadda-05",
+      "category": "shadda",
+      "text": "تَتَبَّع الأثر حتى آخر السطر"
+    },
+    {
+      "id": "shadda-06",
+      "category": "shadda",
+      "text": "هذا حقٌّ واضح لا يُختصر"
+    },
+    {
+      "id": "shadda-07",
+      "category": "shadda",
+      "text": "رَبِّ زدني علمًا نافعًا"
+    },
+    {
+      "id": "shadda-08",
+      "category": "shadda",
+      "text": "أُمّي وصلت قبل الأذان"
+    },
+    {
+      "id": "lam-01",
+      "category": "lam-alef",
+      "text": "لا تنسَ الموعد بعد الظهر"
+    },
+    {
+      "id": "lam-02",
+      "category": "lam-alef",
+      "text": "لأني وصلت متأخرًا بدأت من الفصل الثاني"
+    },
+    {
+      "id": "lam-03",
+      "category": "lam-alef",
+      "text": "لإكمال العمل نحتاج مراجعة أخيرة"
+    },
+    {
+      "id": "lam-04",
+      "category": "lam-alef",
+      "text": "لآدمَ عليه السلام قصة في أول السفر"
+    },
+    {
+      "id": "lam-05",
+      "category": "lam-alef",
+      "text": "لَا إله إلا الله"
+    },
+    {
+      "id": "lam-06",
+      "category": "lam-alef",
+      "text": "الإسلام يحث على إتقان العمل"
+    },
+    {
+      "id": "lam-07",
+      "category": "lam-alef",
+      "text": "الكلمة الأولى في العنوان أوضح"
+    },
+    {
+      "id": "lam-08",
+      "category": "lam-alef",
+      "text": "ملأ الكأس ثم وضعه جانب الدفتر"
+    },
+    {
+      "id": "path-01",
+      "category": "paths",
+      "text": "افتح المسار `/proj/src/محرر.ts` ثم راجع الدالة"
+    },
+    {
+      "id": "path-02",
+      "category": "paths",
+      "text": "الملف `D:\\work\\تقرير.md` جاهز للمراجعة"
+    },
+    {
+      "id": "path-03",
+      "category": "paths",
+      "text": "انظر https://example.com/دليل/بدء قبل التشغيل"
+    },
+    {
+      "id": "path-04",
+      "category": "paths",
+      "text": "احفظ الناتج في `./out/نتيجة.json`"
+    },
+    {
+      "id": "path-05",
+      "category": "paths",
+      "text": "السكربت `/opt/app/bin/نسخ.sh` يطبع ملخصًا"
+    },
+    {
+      "id": "path-06",
+      "category": "paths",
+      "text": "لا تقرأ `C:\\temp\\مسودة.txt` فهو مثال فقط"
+    },
+    {
+      "id": "path-07",
+      "category": "paths",
+      "text": "الوحدة `src\\ui\\نص.ts` تحتاج اختبارًا"
+    },
+    {
+      "id": "path-08",
+      "category": "paths",
+      "text": "الرابط `file:///proj/docs/عربية.md` يشير إلى نسخة محلية"
+    },
+    {
+      "id": "emoji-01",
+      "category": "emoji",
+      "text": "مرحبًا 👋 كيف الحال؟"
+    },
+    {
+      "id": "emoji-02",
+      "category": "emoji",
+      "text": "تم الحفظ ✅ ويمكنك المتابعة"
+    },
+    {
+      "id": "emoji-03",
+      "category": "emoji",
+      "text": "انتبه ⚠️ قبل حذف الفرع"
+    },
+    {
+      "id": "emoji-04",
+      "category": "emoji",
+      "text": "التقييم ⭐⭐⭐ وهذا يكفي للتجربة"
+    },
+    {
+      "id": "emoji-05",
+      "category": "emoji",
+      "text": "أسرة 👨‍👩‍👧 تتمشى في الحديقة"
+    },
+    {
+      "id": "emoji-06",
+      "category": "emoji",
+      "text": "أحسنت 👍 واستمر على هذا الإيقاع"
+    },
+    {
+      "id": "emoji-07",
+      "category": "emoji",
+      "text": "الوقت ⏱️ عشر دقائق فقط"
+    },
+    {
+      "id": "emoji-08",
+      "category": "emoji",
+      "text": "هذه خريطة 🗺️ للطريق المختصر"
+    },
+    {
+      "id": "code-01",
+      "category": "code",
+      "text": "شغّل `npm test` ثم اقرأ الناتج العربي"
+    },
+    {
+      "id": "code-02",
+      "category": "code",
+      "text": "الدالة `layoutBidi` ترتّب الخلايا ولا تبدّل النص"
+    },
+    {
+      "id": "code-03",
+      "category": "code",
+      "text": "مثال: `const title = \"تقرير\";` ثم اطبعه"
+    },
+    {
+      "id": "code-04",
+      "category": "code",
+      "text": "في الحلقة `for (const row of rows)` افحص الاتجاه"
+    },
+    {
+      "id": "code-05",
+      "category": "code",
+      "text": "التعليق في الكود: `// أغلق الملف بعد الكتابة`"
+    },
+    {
+      "id": "code-06",
+      "category": "code",
+      "text": "الأمر `git status` يظهر الملفات، والشرح بالعربي يبقى خارج السياج"
+    },
+    {
+      "id": "code-07",
+      "category": "code",
+      "text": "استخدم `width = 40` عند لف الفقرة الطويلة"
+    },
+    {
+      "id": "code-08",
+      "category": "code",
+      "text": "الاختبار يتوقع `cells[0].logical === \"ك\"` للحرف الأول"
+    },
+    {
+      "id": "iso-01",
+      "category": "isolates",
+      "text": "السعر ⁦$12⁩ فقط لهذا اليوم"
+    },
+    {
+      "id": "iso-02",
+      "category": "isolates",
+      "text": "English ⁧مرحبا⁩ next"
+    },
+    {
+      "id": "iso-03",
+      "category": "isolates",
+      "text": "تجربة ⁨شلونك⁩ داخل الجملة"
+    },
+    {
+      "id": "iso-04",
+      "category": "isolates",
+      "text": "المسار ⁦/tmp/a⁩ ثابت في المثال"
+    },
+    {
+      "id": "iso-05",
+      "category": "isolates",
+      "text": "بعد `npm test` تظهر النتيجة نجحت"
+    },
+    {
+      "id": "iso-06",
+      "category": "isolates",
+      "text": "راجع `layoutBidi` قبل دمج الفرع"
+    },
+    {
+      "id": "iso-07",
+      "category": "isolates",
+      "text": "القوس (ok) يأتي بعد الكلمة العربية"
+    },
+    {
+      "id": "iso-08",
+      "category": "isolates",
+      "text": "سطر مختلط: OK ⁧تم⁩ v2"
+    },
+    {
+      "id": "zwj-01",
+      "category": "zwj-zwnj",
+      "text": "الوصل ممنوع هنا: ل‌ا وليست لا"
+    },
+    {
+      "id": "zwj-02",
+      "category": "zwj-zwnj",
+      "text": "أسرة صغيرة 👨‍👩‍👧 في الصورة"
+    },
+    {
+      "id": "zwj-03",
+      "category": "zwj-zwnj",
+      "text": "حرفان بلا وصل گ‌چ في المثال"
+    },
+    {
+      "id": "zwj-04",
+      "category": "zwj-zwnj",
+      "text": "لام وألف مفصولتان ل‌أ في التدريب"
+    },
+    {
+      "id": "zwj-05",
+      "category": "zwj-zwnj",
+      "text": "رمز مركّب 👨‍💻 بجانب الكلمة مهندس"
+    },
+    {
+      "id": "zwj-06",
+      "category": "zwj-zwnj",
+      "text": "فاصل صفر العرض ‌ بين كلمتين عربيتين"
+    },
+    {
+      "id": "zwj-07",
+      "category": "zwj-zwnj",
+      "text": "واصل ‍ داخل التسلسل 👁️ ثم نص"
+    },
+    {
+      "id": "zwj-08",
+      "category": "zwj-zwnj",
+      "text": "ك‍تاب تُبقي الواصل الظاهر للاختبار"
+    },
+    {
+      "id": "mix-01",
+      "category": "mixed",
+      "text": "الإصدار v1.2.0 صدر يوم 5 ديسمبر"
+    },
+    {
+      "id": "mix-02",
+      "category": "mixed",
+      "text": "النتيجة 12/30 والدرجة النهائية جيد جدًا"
+    },
+    {
+      "id": "mix-03",
+      "category": "mixed",
+      "text": "افتح README.md واقرأ قسم العربية"
+    },
+    {
+      "id": "mix-04",
+      "category": "mixed",
+      "text": "السعر 19.50 دولارًا شاملًا الضريبة"
+    },
+    {
+      "id": "mix-05",
+      "category": "mixed",
+      "text": "المجلد ./notes فيه ملف TODO بالعربية"
+    },
+    {
+      "id": "mix-06",
+      "category": "mixed",
+      "text": "اختبار mixed: Hello ثم مرحبًا ثم OK"
+    },
+    {
+      "id": "mix-07",
+      "category": "mixed",
+      "text": "العداد من ٠ إلى ٩ ثم من 0 إلى 9"
+    },
+    {
+      "id": "mix-08",
+      "category": "mixed",
+      "text": "الرمز #12 يشير إلى الفقرة الثانية في النص"
+    },
+    {
+      "id": "mix-09",
+      "category": "mixed",
+      "text": "في tmux العرض 80 واللغة العربية ظاهرة"
+    },
+    {
+      "id": "mix-10",
+      "category": "mixed",
+      "text": "انسخ السطر كما هو: سلام 2026 ولا تعكس المخزون"
+    },
+    {
+      "id": "para-01",
+      "category": "paragraphs",
+      "text": "بدأ الفريق المراجعة صباحًا.\nقرأ كل واحد فقرة بصوت خافت.\nفي الختام اتفقنا على عنوان أوضح."
+    },
+    {
+      "id": "para-02",
+      "category": "paragraphs",
+      "text": "اللغة العربية تُكتب من اليمين إلى اليسار.\nالأرقام اللاتينية تبقى في اتجاهها.\nالخليط يحتاج ترتيبًا بصريًا دون تغيير النص المخزون."
+    },
+    {
+      "id": "para-03",
+      "category": "paragraphs",
+      "text": "في البصرة يكون المساء دافئًا أغلب السنة.\nالناس يشربون چاي بعد الغروب.\nالحكي يطول إذا كان اللقاء على السطح."
+    },
+    {
+      "id": "para-04",
+      "category": "paragraphs",
+      "text": "السطر الأول يشرح الهدف.\nالسطر الثاني يذكر القيد: لا نبدّل الحروف الأصلية.\nالسطر الثالث يطلب إعادة القياس بعد تغيير العرض."
+    },
+    {
+      "id": "para-05",
+      "category": "paragraphs",
+      "text": "كتب الطالب: وصلت إلى المكتبة عصرًا.\nاستعرت كتابًا في النحو وآخر في التاريخ.\nرجعت والدفتر ما زال في الحقيبة."
+    },
+    {
+      "id": "para-06",
+      "category": "paragraphs",
+      "text": "قال المذيع: نشرة قصيرة ثم فاصل.\nبعد الفاصل حوار عن الخط العربي.\nانتهت الحلقة بتحية للمستمعين."
+    },
+    {
+      "id": "table-01",
+      "category": "table",
+      "text": "│ البند │ العدد │\n│ الشاي │ ١٢ │\n│ الخبز │ ٣ │"
+    },
+    {
+      "id": "table-02",
+      "category": "table",
+      "text": "│ الاسم │ الحالة │\n│ المسودة │ مفتوحة │\n│ المراجعة │ مغلقة │"
+    },
+    {
+      "id": "table-03",
+      "category": "table",
+      "text": "| العمود | القيمة |\n| --- | --- |\n| الاتجاه | من اليمين |\n| العرض | ٤٠ |"
+    },
+    {
+      "id": "table-04",
+      "category": "table",
+      "text": "│ الحرف │ الشكل │\n│ گ │ گاف │\n│ چ │ چيم │\n│ پ │ پاء │"
+    },
+    {
+      "id": "table-05",
+      "category": "table",
+      "text": "│ الخطوة │ النص │\n│ ١ │ مرحبًا │\n│ ٢ │ مرحبًا بك │"
+    },
+    {
+      "id": "table-06",
+      "category": "table",
+      "text": "| المفتاح | المعنى |\n| لا | نفي |\n| لأ | تعليل |\n| لإ | سبب |"
+    },
+    {
+      "id": "stream-01",
+      "category": "stream-transition",
+      "text": "كتاب القواعد",
+      "steps": [
+        "ك",
+        "كت",
+        "كتا",
+        "كتاب",
+        "كتاب القواعد"
+      ]
+    },
+    {
+      "id": "stream-02",
+      "category": "stream-transition",
+      "text": "أهلًا وسهلًا",
+      "steps": [
+        "أ",
+        "أه",
+        "أهل",
+        "أهلًا",
+        "أهلًا و",
+        "أهلًا وسهلًا"
+      ]
+    },
+    {
+      "id": "stream-03",
+      "category": "stream-transition",
+      "text": "گاع الدار",
+      "steps": [
+        "گ",
+        "گا",
+        "گاع",
+        "گاع الدار"
+      ]
+    },
+    {
+      "id": "stream-04",
+      "category": "stream-transition",
+      "text": "الشَّمس طالعة",
+      "steps": [
+        "ا",
+        "ال",
+        "الش",
+        "الشَّ",
+        "الشَّمس",
+        "الشَّمس طالعة"
+      ]
+    },
+    {
+      "id": "stream-05",
+      "category": "stream-transition",
+      "text": "افتح `/proj/ملف.ts`",
+      "steps": [
+        "افتح",
+        "افتح `",
+        "افتح `/proj",
+        "افتح `/proj/ملف.ts`"
+      ]
+    },
+    {
+      "id": "stream-06",
+      "category": "stream-transition",
+      "text": "تم الحفظ ✅",
+      "steps": [
+        "ت",
+        "تم",
+        "تم الحفظ",
+        "تم الحفظ ✅"
+      ]
+    },
+    {
+      "id": "stream-07",
+      "category": "stream-transition",
+      "text": "السلام عليكم ورحمة الله",
+      "steps": [
+        "سلام",
+        "سلامٌ",
+        "السلام عليكم",
+        "السلام عليكم ورحمة الله"
+      ]
+    },
+    {
+      "id": "stream-08",
+      "category": "stream-transition",
+      "text": "چاي العصر",
+      "steps": [
+        "چ",
+        "چا",
+        "چاي",
+        "چاي العصر"
+      ]
+    },
+    {
+      "id": "resize-01",
+      "category": "resize",
+      "text": "هذه فقرة عربية قصيرة تُلف عندما يضيق عرض النافذة ثم تعود سطرًا أطول.",
+      "widths": [
+        8,
+        16,
+        32,
+        64,
+        100
+      ]
+    },
+    {
+      "id": "resize-02",
+      "category": "resize",
+      "text": "في الاختبار نغيّر العرض من ضيق إلى واسع ونراقب اتجاه السطور الملفوفة.",
+      "widths": [
+        8,
+        16,
+        32,
+        64,
+        100
+      ]
+    },
+    {
+      "id": "resize-03",
+      "category": "resize",
+      "text": "گال الراوي: القصة تبدأ في زقاق ضيق وتنتهي عند النهر الواسع بعد المطر.",
+      "widths": [
+        8,
+        16,
+        32,
+        64,
+        100
+      ]
+    },
+    {
+      "id": "resize-04",
+      "category": "resize",
+      "text": "الأرقام 12 و ٣٤ تبقى مع الكلمات عندما ينكسر السطر في منتصف الجملة المختلطة.",
+      "widths": [
+        8,
+        16,
+        32,
+        64,
+        100
+      ]
+    },
+    {
+      "id": "resize-05",
+      "category": "resize",
+      "text": "عنوان التقرير: مراجعة الخط، ثم تفصيل في سطر ثانٍ لا يُحذف عند التصغير.",
+      "widths": [
+        8,
+        16,
+        32,
+        64,
+        100
+      ]
+    },
+    {
+      "id": "resize-06",
+      "category": "resize",
+      "text": "مسار المثال `/proj/src/نص.ts` يجلس داخل فقرة تُعاد لفّها على قياسات مختلفة.",
+      "widths": [
+        8,
+        16,
+        32,
+        64,
+        100
+      ]
+    }
+  ]
+}

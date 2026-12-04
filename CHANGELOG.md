@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0-beta.2 — unpublished candidate
+
+- Font-specific diagnostics grounded in measured cmap coverage, shaped glyph advances and Windows Terminal captures. No font installation or profile change.
+- Optional local reading view of the last visible assistant reply, with native browser shaping; no JavaScript, external resources or history export.
+- See the [technical report](docs/typography/report.md) for terminal layout changes, visual QA and remaining release gates.
+
 ## [1.0.0-beta.1]
 
 - Public beta. The global `pi-arabic` command comes from `@mindistryx/pi-arabic-runtime` and does not replace `pi`.

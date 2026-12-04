@@ -16,7 +16,7 @@ export async function runCommand(args, host) {
     return { text: `Pi Arabic saved: ${action}. ${activation}${host.env.PI_TUI_BIDI ? ' A shell override takes precedence.' : ''}` };
   }
   if (argument !== 'status' && argument !== 'doctor') {
-    return { text: 'Usage: /arabic on | off | auto | native | status | doctor', warning: true };
+    return { text: 'Usage: /arabic on | off | auto | native | status | doctor | read NAME.html (runtime)', warning: true };
   }
   const saved = await readMode(host.directory);
   const runtime = host.patched ? 'Pi Arabic runtime' : 'stock Pi; diagnostic commands only';
@@ -27,5 +27,5 @@ export async function runCommand(args, host) {
   const { host: terminal, transport } = terminalSignals(host.env);
   const segmentation = [...new Intl.Segmenter('ar', { granularity: 'grapheme' }).segment('گَ')].length === 1;
   const hint = host.patched ? '' : `\n${runtimeHint}`;
-  return { text: `${status}${hint}\nNode ${process.versions.node}; Unicode ${process.versions.unicode}; Arabic grapheme probe: ${segmentation ? 'pass' : 'fail'}\nTerminal: ${terminal}; transport: ${transport}\nCannot query the terminal font or prove host BiDi from environment variables. Compare this sample: السَّلَامُ عَلَيْكُمْ — Python v1.2.0` };
+  return { text: `${status}${hint}\nNode ${process.versions.node}; Unicode ${process.versions.unicode}; Arabic grapheme probe: ${segmentation ? 'pass' : 'fail'}\nTerminal: ${terminal}; transport: ${transport}\nActive font and per-glyph fallback: unknown. Cannot query the terminal font or prove host BiDi from environment variables.\nCompare these separately: joined ببب | nonjoining دب | ligatures لا لأ لإ لآ | marks سَّ | mixed گپ v1.2.0. Check the face, size and zoom in your terminal profile. A font can cover ل but lack the presentation form ﻟ.\nOn Windows Terminal, compare Courier New and Cascadia Mono in a disposable profile. On a verified native-BiDi host compare native mode without tmux. No font or terminal settings were changed.${host.patched ? '\nFor positioned glyphs outside the terminal, /arabic read NAME.html saves only the visible last reply.' : ''}` };
 }

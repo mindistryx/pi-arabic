@@ -1,5 +1,7 @@
 # Troubleshooting
 
+**Beta 2 / disconnected glyphs:** First compare `بببببب` with `دب دب` in `/arabic doctor`. If ordering is correct but joins have gaps, changing BiDi mode is not the same as changing fonts. In a **separate** Windows Terminal profile compare Cascadia Mono 2407.024 with Courier New 6.95 at identical size. See the [measured face comparisons](typography/report.md); check DejaVu Sans Mono if available. Do not install fonts or patch terminal DLLs to run Pi. If marks or ligatures are still unsuitable, the candidate can explicitly save a last-reply reading view: `/arabic read sample.html`. It is local, read-only and not a live terminal.
+
 Full Arabic rendering is the `pi-arabic` command from `@mindistryx/pi-arabic-runtime` (public beta **1.0.0-beta.1**, pinned to Pi 1.8.0). Step-by-step install, including Windows and the offline archive, is in [install.md](install.md). **The `pi-arabic` extension on stock Pi does not enable rendering.**
 
 ## Install and launch

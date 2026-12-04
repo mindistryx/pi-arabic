@@ -1,5 +1,7 @@
 # Compatibility
 
+For the unreleased Beta 2 branch, see [tested hosts, face versions and visual limitations](typography/report.md). The historical release matrix below is for Beta 1; a passing CI job on an OS is not a visual test of its terminal.
+
 Only the exact **Pi 1.8.0** downstream build is released for full rendering. The companion was tested against stock 1.8.0; on stock it only shows diagnostics and saves an explicit preference. The runtime requires Node 22.19+, tested with Node 25 on Windows and Node 26 on Linux. No package lifecycle scripts are needed.
 
 | Host or behavior | Evidence |

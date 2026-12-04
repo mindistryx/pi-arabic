@@ -50,8 +50,11 @@ jobs:
           launcher="$RUNNER_TEMP/isolated/node_modules/@mindistryx/pi-arabic-runtime/launcher.mjs"
           node "$launcher" --version
           bash test/tmux-smoke.sh "$launcher"
+          (cd artifacts && sha256sum -- *.tgz > SHA256SUMS && sha256sum -c SHA256SUMS)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: pi-arabic-candidate
-          path: artifacts/*.tgz
+          path: |
+            artifacts/*.tgz
+            artifacts/SHA256SUMS
           if-no-files-found: error
