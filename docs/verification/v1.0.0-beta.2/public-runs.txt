@@ -1,0 +1,39 @@
+=== windows-public-lifecycle ===
+1.6.1
+installed 1.0.0-beta.2
+fresh beta passed
+installed 1.0.0-beta.1
+installed 1.0.0-beta.2
+in-place Beta 1 -> Beta 2 passed
+installed 1.0.0-beta.1
+rollback, uninstall and fixture file preservation passed
+1.6.1
+stock launcher unchanged
+=== linux-public-lifecycle ===
+1.8.0
+installed 1.0.0-beta.2
+fresh beta passed
+installed 1.0.0-beta.1
+installed 1.0.0-beta.2
+in-place Beta 1 -> Beta 2 passed
+installed 1.0.0-beta.1
+rollback, uninstall and fixture file preservation passed
+1.8.0
+stock runtime unchanged
+=== windows-public-tty-test ===
+Windows clipboard copied the original logical assistant message
+fullscreen input, request, session, reading command verified
+Windows clipboard copied the original logical assistant message
+regular input, request, session, reading command verified
+exit=0
+=== windows-public-companion ===
+1.0.0-beta.2
+1.6.1
+COMPANION_WINDOWS_OK
+=== linux-public-tty-2 ===
+In-place upgrade: settings selected provider/model, extension loaded, skill discovered, synthetic auth resolved, and Beta 1 session resumed on Beta 2.
+Linux/tmux fullscreen: actual CLI, status, edited prompt, request, saved session, stream, and resize passed.
+Linux/tmux regular: actual CLI, status, edited prompt, request, saved session, stream, and resize passed.
+companion manifest 1.0.0-beta.2
+Companion removed. LINUX_COMPLETE
+exit=0

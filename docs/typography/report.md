@@ -1,4 +1,6 @@
-# Beta 2 typography investigation · visual review build, not a release
+# Beta 2 typography investigation
+
+Historical experiments on the approved build. For the later portable VS Code capture and results from the public packages, see [final-host verification](../verification/v1.0.0-beta.2/README.md) and [public npm verification](../verification/v1.0.0-beta.2/public.md).
 
 **Finding:** there are at least three independent problems. Beta 1 left unused cells on the right of RTL prose. It mistook the slash in `ت1/2` for a file path. And a font that can shape *logical* Arabic can still lack the *display forms* that Pi writes to Windows Terminal. Fixing one of these does not fix the others.
 

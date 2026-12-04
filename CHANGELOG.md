@@ -1,10 +1,12 @@
 # Changelog
 
-## 1.0.0-beta.2 — unpublished candidate
+## 1.0.0-beta.2 — public beta
+
+[Bilingual release notes](docs/release-beta2.md) · [Public installation verification](docs/verification/v1.0.0-beta.2/public.md). Both packages use the `beta` tag; `latest` was left on Beta 1.
 
 - Font-specific diagnostics grounded in measured cmap coverage, shaped glyph advances and Windows Terminal captures. No font installation or profile change.
 - Optional local reading view of the last visible assistant reply, with native browser shaping; no JavaScript, external resources or history export.
-- See the [technical report](docs/typography/report.md) for terminal layout changes, visual QA and remaining release gates.
+- See the [technical report](docs/typography/report.md) for terminal layout changes, visual QA and remaining host limitations.
 
 ## [1.0.0-beta.1]
 

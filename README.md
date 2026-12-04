@@ -1,72 +1,33 @@
 # Pi Arabic
 
-**Beta 2 development branch — not published.** The npm commands below still install Beta 1. See the [typography investigation, pixels and review gates](docs/typography/report.md). A reading-only graphical fallback is available in the candidate: `/arabic read reply.html` explicitly saves the last visible assistant text in a new local file. Open it in your browser; it does not edit, execute or upload anything. Delete it afterwards, especially in a shared or synced workspace.
+Read and edit Arabic in Pi Coding Agent’s terminal without changing the Unicode text sent to the provider or saved in a session. [بالعربي](README.ar.md) · [Beta 2 release](https://github.com/MindistryX/pi-arabic/releases/tag/v1.0.0-beta.2) · MIT, MindistryX
 
-**Readable Arabic in Pi Coding Agent’s terminal, with the original Unicode preserved.** A free, MIT-licensed project by MindistryX. Public beta **1.0.0-beta.1**. [اقرأ بالعربي](README.ar.md).
+## Install or update — Windows PowerShell and Linux
 
-![Pi Arabic rendering a mixed Arabic reply in Windows Terminal](docs/media/after.png)
-
-Pi Arabic has **two independent packages**. Stock Pi does not expose a renderer or input-decoder hook, so the extension and the runtime are not interchangeable:
-
-| Package | What it does |
-| --- | --- |
-| `pi-arabic` | A normal Pi extension for `/arabic` preferences and diagnostics. **Installing only this extension does not enable Arabic rendering on stock Pi.** |
-| `@mindistryx/pi-arabic-runtime` | The program that does the rendering. It adds the `pi-arabic` command, pinned to upstream **Pi 1.8.0**, and it already includes `/arabic`. Do not install the companion into this command just to get those commands. |
-
-## Install
-
-You need **Node.js 22.19 or newer** (that includes npm) and any terminal font that can draw Arabic letters.
-
-Arabic rendering needs the runtime. The extension alone cannot turn it on.
+Use Node.js 22.19 or newer. Close any running `pi-arabic`, then:
 
 ```sh
 npm install -g @mindistryx/pi-arabic-runtime@beta
 pi-arabic
 ```
 
-`pi-arabic` accepts the same arguments as `pi`. It uses the same Pi profile, providers, logins, models, settings, skills, extensions, and sessions. The normal `pi` command keeps working unchanged.
+**`beta` is `1.0.0-beta.2`; `latest` remains Beta 1 at release.** The runtime adds a separate `pi-arabic` executable based on Pi **1.8.0**; it does not replace `pi`. It uses the same profile by default. For an independent profile, run `pi-arabic --agent-dir ./arabic-test-profile`. To check the package version, use `npm ls -g @mindistryx/pi-arabic-runtime`; `pi-arabic --version` reports the upstream Pi version instead.
 
-Optional separate test profile:
+The [runtime](https://www.npmjs.com/package/@mindistryx/pi-arabic-runtime) includes `/arabic`. The optional [companion](https://www.npmjs.com/package/pi-arabic) adds preferences and diagnostics to **stock Pi**, not Arabic rendering. Install it there with `pi install npm:pi-arabic@beta`, or remove it with `pi remove npm:pi-arabic`.
 
-```sh
-pi-arabic --agent-dir ./arabic-test-profile
-```
+## What changed in Beta 2?
 
-- **Update:** `npm install -g @mindistryx/pi-arabic-runtime@beta`
-- **Roll back to this beta:** `npm install -g @mindistryx/pi-arabic-runtime@1.0.0-beta.1`
-- **Use stock Pi again:** run `pi`
-- **Uninstall:** `npm uninstall -g @mindistryx/pi-arabic-runtime`
+[Beta 1 screenshot](docs/typography/terminal/b2-beta1-f0-fullscreen.png) → [Beta 2, same terminal and font](docs/typography/terminal/b2-beta2-f0-fullscreen.png)
 
-Uninstall leaves your Pi profile in place. You can delete `pi-arabic.json` from the Pi profile folder if you want (default `~/.pi/agent/`).
+- Arabic paragraphs in the editor and replies align right on the visual backend, including wrapped lines. Cursor positions still refer to the original text. Code and tables keep their grid. `PI_TUI_ALIGN=auto|left|right` controls prose alignment separately from ordering.
+- A standalone marked letter can retain its original base rather than an unavailable presentation form. Mixed fractions such as `ت1/2` keep their order. See the [font measurements and mark comparison](docs/typography/report.md).
+- `/arabic read reply.html` saves only the last visible reply in a new local file. Open it in a browser for font-level shaping, including ligatures the terminal grid cannot represent. Do not put private replies in shared or synced folders.
+- All **91,699** Unicode 13 vectors passed at the paragraph-direction and grapheme-start ordering seam. In the 600-row history [benchmark](docs/typography/bench/README.md), p95 frame time fell from **40.72 to 16.09 ms**; that is not a GPU paint measurement.
 
-Pi’s own self-update is blocked inside `pi-arabic`, so an update cannot drop the Arabic changes or replace `pi`. Use the npm command above.
+## Choose a mode and font
 
-**Optional companion, diagnostics only.** People who stay on stock Pi can run `pi install npm:pi-arabic@beta` and remove it with `pi remove npm:pi-arabic`. From GitHub: `pi install git:github.com/MindistryX/pi-arabic@v1.0.0-beta.1`. This does **not** enable Arabic rendering.
+Use `/arabic status` and `/arabic doctor` first. `/arabic auto` is the default; `/arabic on` forces visual ordering, `/arabic native` delegates to a terminal that shapes and reorders Arabic, and `/arabic off` disables Pi’s visual processing. Restart after changing modes. The terminal’s actual fallback font is **unknown**.
 
-**Advanced / offline.** Download `mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz` and `SHA256SUMS` from the GitHub release [v1.0.0-beta.1](https://github.com/MindistryX/pi-arabic/releases/tag/v1.0.0-beta.1). Verify with `sha256sum -c SHA256SUMS`, or in PowerShell `Get-FileHash -Algorithm SHA256`, then `npm install -g ./mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz`.
+If `بببببب` looks disconnected, compare a **separate** Windows Terminal profile in Courier New 6.95 or DejaVu Sans Mono 2.35 at the same size. Both avoided the gaps measured in Cascadia Mono/Code 2407.024 for that sample; neither guarantees perfect Arabic. Pi doesn’t change fonts or terminal settings. The visual editor keeps lam–alef as two editable graphemes. Terminal-native selection may copy visual forms; use Pi’s Copy Last Message for logical text.
 
-Repository: <https://github.com/MindistryX/pi-arabic>. npm: [pi-arabic](https://www.npmjs.com/package/pi-arabic) and [@mindistryx/pi-arabic-runtime](https://www.npmjs.com/package/@mindistryx/pi-arabic-runtime).
-
-The short steps above are enough to start. Details, Windows notes, and modes are in the [install guide](docs/install.md).
-
-## Commands
-
-Inside `pi-arabic`, these commands change how Arabic is drawn. On stock Pi they only save a preference and show diagnostics. They still do not enable rendering there.
-
-| Command | Effect |
-| --- | --- |
-| `/arabic on` | Force Pi visual rendering on the next launch. |
-| `/arabic off` | Disable Pi's visual renderer; the host may still display RTL. |
-| `/arabic auto` | Default: use the fallback unless there is a direct native VTE signal. |
-| `/arabic native` | Send logical text to a terminal that already does shaping and BiDi. |
-| `/arabic status` | Show the runtime and saved setting. |
-| `/arabic doctor` | Check Pi/Node/Unicode and report terminal signals; show an Arabic sample to judge the font visually. |
-
-Preferences are saved only when you change the mode, in `pi-arabic.json` inside the selected Pi profile. Restart `pi-arabic` to apply a change. A valid `PI_TUI_BIDI` value overrides the file (`visual`, `native`, `auto`, or `off`; `/arabic on` stores `visual`). If text is processed twice, try `/arabic native`. If it is still disconnected or backwards, try `/arabic on`. Do not change model, provider, system prompt, or locale.
-
-## Scope and limitations
-
-- Covers Arabic prompts and streamed output, mixed code/paths/versions, Iraqi Arabic letters and common diacritics, Markdown, logical message copy and fullscreen transcript selection. Original text still goes to the provider, history, tools, and session files.
-- The fallback uses one terminal cell per Arabic letter where possible, not full OpenType shaping or lam–alef ligature compaction. Soft wraps retain base direction, not arbitrary embeddings across rows. RTL order is automatic; layout chrome stays in Pi’s existing grid, so paragraphs are not globally right-aligned.
-- Terminal-owned selection in regular mode can copy visual cells. Use Pi’s Copy Last Message or fullscreen transcript selection. Third-party editors that draw or position their own cursors may behave differently. Arabic is the tested language. Persian, Urdu and Hebrew are not declared supported.
-- See the [install guide](docs/install.md), [compatibility matrix](docs/compatibility.md), [troubleshooting](docs/troubleshooting.md), [architecture](docs/architecture.md), [security audit](docs/security-audit.md), [security policy](SECURITY.md), and [contributing](CONTRIBUTING.md). [Before](docs/media/before.png) · [Short demo](docs/media/demo.gif).
+[Install, rollback and uninstall](docs/install.md) · [Compatibility, including VS Code](docs/compatibility.md) · [Troubleshooting](docs/troubleshooting.md) · [Architecture](docs/architecture.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)

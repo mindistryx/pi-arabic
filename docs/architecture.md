@@ -1,6 +1,6 @@
 # Architecture decision: companion + isolated runtime
 
-**Beta 2 development:** retain the two packages and the reversible cell map. Runtime-only reading view is an alternative surface, not a third package or terminal protocol: an explicit command passes the current branch’s last assistant text to a static HTML writer. Direction is resolved by the browser per line; fenced code stays LTR. Markdown is displayed as text, never injected as markup. No browser dependency, server, automatic launch or real-time editing. See [font measurements and design trade-offs](typography/report.md).
+**Beta 2:** retain the two packages and the reversible cell map. Runtime-only reading view is an alternative surface, not a third package or terminal protocol: an explicit command passes the current branch’s last assistant text to a static HTML writer. Direction is resolved by the browser per line; fenced code stays LTR. Markdown is displayed as text, never injected as markup. No browser dependency, server, automatic launch or real-time editing. See [font measurements and design trade-offs](typography/report.md).
 
 **Status:** adopted for v1.0.0-beta.1, upstream Pi pinned to commit `867444aa64f64a5dd69efe74a620530fa5fd37ea` (`v1.8.0`).
 
