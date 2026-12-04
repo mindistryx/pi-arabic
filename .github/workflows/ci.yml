@@ -1,0 +1,59 @@
+name: Verify Pi Arabic
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extension:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run check
+      - run: npm test
+      - run: npm pack --ignore-scripts --dry-run
+  runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '26'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ripgrep fd-find xvfb xclip libxcb1-dev tmux
+          mkdir -p "$RUNNER_TEMP/pi-tools"
+          ln -s "$(command -v fdfind)" "$RUNNER_TEMP/pi-tools/fd"
+          echo "$RUNNER_TEMP/pi-tools" >> "$GITHUB_PATH"
+      - run: |
+          git clone --depth 1 --branch v1.8.0 https://github.com/earendil-works/pi.git "$RUNNER_TEMP/upstream"
+          test "$(git -C "$RUNNER_TEMP/upstream" rev-parse HEAD)" = 867444aa64f64a5dd69efe74a620530fa5fd37ea
+          git -C "$RUNNER_TEMP/upstream" apply "$GITHUB_WORKSPACE/patches/pi-v1.8.0.patch"
+          bash scripts/upstream-linux.sh "$RUNNER_TEMP/upstream"
+          node test/unicode-layout.mjs "$RUNNER_TEMP/upstream"
+      - run: |
+          npm run build:runtime -- "$RUNNER_TEMP/upstream"
+          npm pack --ignore-scripts --pack-destination artifacts
+          npm install --prefix "$RUNNER_TEMP/isolated" --ignore-scripts ./artifacts/mindistryx-pi-arabic-runtime-1.0.0.tgz
+          launcher="$RUNNER_TEMP/isolated/node_modules/@mindistryx/pi-arabic-runtime/launcher.mjs"
+          node "$launcher" --version
+          bash test/tmux-smoke.sh "$launcher"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: pi-arabic-candidate
+          path: artifacts/*.tgz
+          if-no-files-found: error

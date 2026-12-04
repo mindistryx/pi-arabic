@@ -1,0 +1,1914 @@
+diff --git a/package-lock.json b/package-lock.json
+index 03235e8..ab78b9c 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -236,9 +236,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -253,9 +250,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -270,9 +264,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -287,9 +278,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -1204,7 +1192,8 @@
+ 			"version": "0.1.2",
+ 			"resolved": "https://registry.npmjs.org/@earendil-works/design-tokens/-/design-tokens-0.1.2.tgz",
+ 			"integrity": "sha512-En8tLfFF9jasWAiqnSBNbrqhWS7e1Q/pRF4++i2g4LEvgRxNVq5apFPkK9e3qmAkRlVeQWMHXlygVRi+hlTkfw==",
+-			"license": "ISC"
++			"license": "ISC",
++			"peer": true
+ 		},
+ 		"node_modules/@earendil-works/elanor-fonts": {
+ 			"version": "0.1.0",
+@@ -1974,9 +1963,6 @@
+ 				"arm"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -1994,9 +1980,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -2014,9 +1997,6 @@
+ 				"ppc64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -2034,9 +2014,6 @@
+ 				"riscv64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -2054,9 +2031,6 @@
+ 				"s390x"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -2074,9 +2048,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -2094,9 +2065,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -2114,9 +2082,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "LGPL-3.0-or-later",
+ 			"optional": true,
+ 			"os": [
+@@ -2134,9 +2099,6 @@
+ 				"arm"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2160,9 +2122,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2186,9 +2145,6 @@
+ 				"ppc64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2212,9 +2168,6 @@
+ 				"riscv64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2238,9 +2191,6 @@
+ 				"s390x"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2264,9 +2214,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2290,9 +2237,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2316,9 +2260,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "Apache-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -2691,9 +2632,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -2711,9 +2649,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -2731,9 +2666,6 @@
+ 				"ppc64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -2751,9 +2683,6 @@
+ 				"s390x"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -2771,9 +2700,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -2791,9 +2717,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "MIT",
+ 			"optional": true,
+ 			"os": [
+@@ -3106,6 +3029,7 @@
+ 			"resolved": "https://registry.npmjs.org/@types/react/-/react-19.2.14.tgz",
+ 			"integrity": "sha512-ilcTH/UniCkMdtexkoCN0bI7pMcJDvmQFPvuPvmEaYA/NSfFTAgdUSLAoVjaRJm7+6PvcM+q1zYOwS4wTYMF9w==",
+ 			"license": "MIT",
++			"peer": true,
+ 			"dependencies": {
+ 				"csstype": "^3.2.2"
+ 			}
+@@ -3769,6 +3693,15 @@
+ 				"tweetnacl": "^0.14.3"
+ 			}
+ 		},
++		"node_modules/bidi-js": {
++			"version": "1.1.0",
++			"resolved": "https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz",
++			"integrity": "sha512-fX1Onk0tdVPC7obPWB5EbJ1z7NVhLq4m2xZLq2YXBkxzMXIGRpNMU88n0EPgWseKl12J7zXs7qrDxPK4sRs2fg==",
++			"license": "MIT",
++			"dependencies": {
++				"require-from-string": "^2.0.2"
++			}
++		},
+ 		"node_modules/bignumber.js": {
+ 			"version": "9.3.1",
+ 			"resolved": "https://registry.npmjs.org/bignumber.js/-/bignumber.js-9.3.1.tgz",
+@@ -4758,9 +4691,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MPL-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -4782,9 +4712,6 @@
+ 				"arm64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "MPL-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -4806,9 +4733,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"glibc"
+-			],
+ 			"license": "MPL-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -4830,9 +4754,6 @@
+ 				"x64"
+ 			],
+ 			"dev": true,
+-			"libc": [
+-				"musl"
+-			],
+ 			"license": "MPL-2.0",
+ 			"optional": true,
+ 			"os": [
+@@ -4969,6 +4890,7 @@
+ 			"resolved": "https://registry.npmjs.org/marked/-/marked-18.0.11.tgz",
+ 			"integrity": "sha512-HnslJfsZkRPBDJRHvVtAaWlZHEpSu7u8LgQuJCELjRKuWR+hpq4A7sLq3p8HaI9ypVoXDXxV34CsQJEe1+J5Aw==",
+ 			"license": "MIT",
++			"peer": true,
+ 			"bin": {
+ 				"marked": "bin/marked.js"
+ 			},
+@@ -5301,6 +5223,7 @@
+ 			"integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==",
+ 			"dev": true,
+ 			"license": "MIT",
++			"peer": true,
+ 			"engines": {
+ 				"node": ">=12"
+ 			},
+@@ -5482,6 +5405,7 @@
+ 			"resolved": "https://registry.npmjs.org/react/-/react-19.3.0.tgz",
+ 			"integrity": "sha512-E8LUcbtBWt20bbl2YoHfx4ZDBdxVTfOKtCZn9cDSJ4l6/nuoApcpIBcj47t2wZoVX8g2ZHuMHbiShgCR1T5Sog==",
+ 			"license": "MIT",
++			"peer": true,
+ 			"engines": {
+ 				"node": ">=0.10.0"
+ 			}
+@@ -5491,6 +5415,7 @@
+ 			"resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.0.tgz",
+ 			"integrity": "sha512-JDk8dgif51OjFoDE70+OT9ICyYr+69HlmihNwp1+Nsfbna3t5sIiCa9ZJktDmQ4/1b/rn26hIAR2uYXDMr5r0Q==",
+ 			"license": "MIT",
++			"peer": true,
+ 			"dependencies": {
+ 				"scheduler": "^0.28.0"
+ 			},
+@@ -5517,7 +5442,6 @@
+ 			"version": "2.0.2",
+ 			"resolved": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz",
+ 			"integrity": "sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==",
+-			"dev": true,
+ 			"license": "MIT",
+ 			"engines": {
+ 				"node": ">=0.10.0"
+@@ -5901,6 +5825,7 @@
+ 			"integrity": "sha512-Bf+ILmBgretUrdJxzXM0SgXLZ3XfiaUuOj/IKQHuTXip+05Xn+uyEYdVg0kYDipTBcLrCVyUzAPz7QmArb0mmw==",
+ 			"dev": true,
+ 			"license": "MIT",
++			"peer": true,
+ 			"engines": {
+ 				"node": ">=14.0.0"
+ 			}
+@@ -6004,6 +5929,7 @@
+ 			"integrity": "sha512-i7qRCmY42zmCwnYlh9H2SvLEypEFGye5iRmEMKjcGi7zk9UquigRjFtTLz0TYqr0ZGLZhaMHl/foy1bZR+Cwlw==",
+ 			"dev": true,
+ 			"license": "MIT",
++			"peer": true,
+ 			"dependencies": {
+ 				"pathe": "^2.0.3"
+ 			}
+@@ -6030,6 +5956,7 @@
+ 			"integrity": "sha512-IftLE8phJhdNRIGNEV4JCCvfNScoZQVfcXaN8TQropWGJtOHcu+iAB9pHcuGvmEb/kddw0LBe/jS8ztdC6xdiQ==",
+ 			"dev": true,
+ 			"license": "MIT",
++			"peer": true,
+ 			"dependencies": {
+ 				"lightningcss": "^1.33.0",
+ 				"picomatch": "^4.0.7",
+@@ -6108,6 +6035,7 @@
+ 			"integrity": "sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA==",
+ 			"dev": true,
+ 			"license": "MIT",
++			"peer": true,
+ 			"dependencies": {
+ 				"@vitest/expect": "4.1.12",
+ 				"@vitest/mocker": "4.1.12",
+@@ -6268,6 +6196,7 @@
+ 			"dev": true,
+ 			"hasInstallScript": true,
+ 			"license": "Apache-2.0",
++			"peer": true,
+ 			"bin": {
+ 				"workerd": "bin/workerd"
+ 			},
+@@ -6742,6 +6671,7 @@
+ 			"version": "1.8.0",
+ 			"license": "MIT",
+ 			"dependencies": {
++				"bidi-js": "1.1.0",
+ 				"get-east-asian-width": "1.6.0",
+ 				"marked": "18.0.11",
+ 				"marked-cjk-friendly": "0.1.2"
+diff --git a/packages/coding-agent/docs/environment-variables.md b/packages/coding-agent/docs/environment-variables.md
+index d3983c9..d046f0f 100644
+--- a/packages/coding-agent/docs/environment-variables.md
++++ b/packages/coding-agent/docs/environment-variables.md
+@@ -90,6 +90,7 @@ These variables are read by Pi itself:
+ | `PI_RADIUS_GATEWAY` | Override the Radius gateway origin used by `/bug` uploads |
+ | `PI_CLEAR_ON_SHRINK` | Set to `1` to clear empty rows when rendered content shrinks; the `terminal.clearOnShrink` setting takes precedence. See [Settings](settings.md) |
+ | `PI_HARDWARE_CURSOR` | Set to `1` to show the hardware cursor; see [Terminal setup](terminal-setup.md) |
++| `PI_TUI_BIDI` | `auto`, `visual` (Pi orders and shapes cells), or `native` (delegate to the host); see [Arabic and bidirectional text](terminal-setup.md#arabic-and-bidirectional-text) |
+ | `PI_CLIPBOARD_OSC52` | Set to `1` to also send copied text to the terminal with OSC 52 after the local clipboard write, as Pi does over SSH. Use it when a remote client reaches Pi without SSH variables, such as a multiplexer attached from another machine or a remote IDE daemon |
+ | `PI_HYPERLINKS` | Override OSC 8 hyperlink detection with `1`, `0`, or `auto` |
+ | `PI_PROGRAM_STATUS` | Override OSC 7501 program status detection: `1` always reports, `0` never reports; otherwise Pi reports only after the terminal confirms support. See [Terminal setup](terminal-setup.md#program-status) |
+diff --git a/packages/coding-agent/docs/terminal-setup.md b/packages/coding-agent/docs/terminal-setup.md
+index dbb8f55..47b253c 100644
+--- a/packages/coding-agent/docs/terminal-setup.md
++++ b/packages/coding-agent/docs/terminal-setup.md
+@@ -207,6 +207,14 @@ export PI_HARDWARE_CURSOR=1
+ pi
+ ```
+ 
++## Arabic and bidirectional text
++
++Pi retains logical Unicode in prompts, sessions, tool arguments, transcript search, and message copy. On a terminal that displays left-to-right cells, it orders Arabic and mixed-direction text for the display, selects contextual letter forms, and moves the prompt's horizontal cursor in screen order. Backspace and Delete still remove logical graphemes.
++
++Set `PI_TUI_BIDI=visual` to use Pi's cell renderer or `PI_TUI_BIDI=native` to send logical text to a terminal that already implements BiDi and Arabic shaping. The default `auto` uses visual cells except when there is a direct VTE signal. SSH and tmux do not reliably identify the outer terminal's BiDi behavior: set the mode on the host running Pi if needed. If Arabic is ordered or shaped twice, use `native` instead of changing the text itself.
++
++The visual path keeps one cell per Arabic letter rather than collapsing ligatures. Its appearance depends on terminal font fallback, and soft wraps carry the paragraph direction but do not carry arbitrary embedding state across rows. In regular mode, the terminal owns mouse selection and may copy the displayed presentation forms. Use Pi's Copy Last Message action or fullscreen transcript selection to copy logical text.
++
+ ## Override detected capabilities
+ 
+ Pi automatically detects OSC 8 hyperlinks, inline image protocols, and truecolor support. A terminal proxy or multiplexer can make that detection inaccurate.
+diff --git a/packages/coding-agent/install-lock/package-lock.json b/packages/coding-agent/install-lock/package-lock.json
+index 263bf32..8ac6722 100644
+--- a/packages/coding-agent/install-lock/package-lock.json
++++ b/packages/coding-agent/install-lock/package-lock.json
+@@ -524,6 +524,7 @@
+ 			"resolved": "https://registry.npmjs.org/@earendil-works/pi-tui/-/pi-tui-1.8.0.tgz",
+ 			"license": "MIT",
+ 			"dependencies": {
++				"bidi-js": "1.1.0",
+ 				"get-east-asian-width": "1.6.0",
+ 				"marked": "18.0.11",
+ 				"marked-cjk-friendly": "0.1.2"
+@@ -758,6 +759,15 @@
+ 				}
+ 			]
+ 		},
++		"node_modules/bidi-js": {
++			"version": "1.1.0",
++			"resolved": "https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz",
++			"integrity": "sha512-fX1Onk0tdVPC7obPWB5EbJ1z7NVhLq4m2xZLq2YXBkxzMXIGRpNMU88n0EPgWseKl12J7zXs7qrDxPK4sRs2fg==",
++			"license": "MIT",
++			"dependencies": {
++				"require-from-string": "^2.0.2"
++			}
++		},
+ 		"node_modules/bignumber.js": {
+ 			"version": "9.3.1",
+ 			"resolved": "https://registry.npmjs.org/bignumber.js/-/bignumber.js-9.3.1.tgz",
+@@ -1138,7 +1148,8 @@
+ 			},
+ 			"engines": {
+ 				"node": ">= 20"
+-			}
++			},
++			"peer": true
+ 		},
+ 		"node_modules/marked-cjk-friendly": {
+ 			"version": "0.1.2",
+@@ -1353,6 +1364,15 @@
+ 			"integrity": "sha512-FCqGtGOrMgzUiIrMNMA2YnsOxCNwo31dzqXvclXUC6xeT35NJLKXQJsvbeCTjvoFAwZgEAPg8U6+KAPDGXn8Mg==",
+ 			"license": "MIT"
+ 		},
++		"node_modules/require-from-string": {
++			"version": "2.0.2",
++			"resolved": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz",
++			"integrity": "sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==",
++			"license": "MIT",
++			"engines": {
++				"node": ">=0.10.0"
++			}
++		},
+ 		"node_modules/retry": {
+ 			"version": "0.13.1",
+ 			"resolved": "https://registry.npmjs.org/retry/-/retry-0.13.1.tgz",
+diff --git a/packages/tui/package.json b/packages/tui/package.json
+index 2307f71..e15df23 100644
+--- a/packages/tui/package.json
++++ b/packages/tui/package.json
+@@ -29,7 +29,8 @@
+ 		"native/linux/src/**/*.{c,h}",
+ 		"native/linux/build.sh",
+ 		"native/linux/README.md",
+-		"README.md"
++		"README.md",
++		"unicode-data-license.txt"
+ 	],
+ 	"keywords": [
+ 		"tui",
+@@ -52,6 +53,7 @@
+ 	},
+ 	"types": "./dist/index.d.ts",
+ 	"dependencies": {
++		"bidi-js": "1.1.0",
+ 		"get-east-asian-width": "1.6.0",
+ 		"marked": "18.0.11",
+ 		"marked-cjk-friendly": "0.1.2"
+diff --git a/packages/tui/src/components/editor.ts b/packages/tui/src/components/editor.ts
+index 8160f01..88ecdca 100644
+--- a/packages/tui/src/components/editor.ts
++++ b/packages/tui/src/components/editor.ts
+@@ -1,4 +1,6 @@
+ import type { AutocompleteProvider, AutocompleteSuggestions } from "../autocomplete.ts";
++import { layoutBidi, needsBidi, useVisualBidi, visualCarets } from "../bidi-layout.ts";
++import { bidiDirectionMarker } from "../bidi-terminal.ts";
+ import { getKeybindings } from "../keybindings.ts";
+ import { decodePrintableKey, matchesKey } from "../keys.ts";
+ import { KillRing } from "../kill-ring.ts";
+@@ -231,6 +233,7 @@ interface EditorSnapshot {
+ 
+ interface LayoutLine {
+ 	text: string;
++	bidiDirection?: "rtl" | "ltr";
+ 	hasCursor: boolean;
+ 	cursorPos?: number;
+ }
+@@ -614,7 +617,8 @@ export class Editor implements Component, Focusable {
+ 			const lineRightPadding = cursorInPadding ? rightPadding.slice(1) : rightPadding;
+ 
+ 			// Render the line (no side borders, just horizontal lines above and below)
+-			result.push(`${leftPadding}${displayText}${padding}${lineRightPadding}`);
++			const direction = layoutLine.bidiDirection ? bidiDirectionMarker(layoutLine.bidiDirection) : "";
++			result.push(`${leftPadding}${direction}${displayText}${padding}${lineRightPadding}`);
+ 		}
+ 
+ 		// Render bottom border (with scroll indicator if more content below)
+@@ -674,6 +678,13 @@ export class Editor implements Component, Focusable {
+ 		const maxPadding = Math.max(0, Math.floor((event.width - 1) / 2));
+ 		const paddingX = Math.min(this.paddingX, maxPadding);
+ 		const targetColumn = Math.max(0, event.x - paddingX);
++		const carets = this.getBidiCarets(visualLine);
++		if (carets) {
++			const target = carets.findLast((caret) => caret.column <= targetColumn) ?? carets[0]!;
++			this.state.cursorLine = visualLine.logicalLine;
++			this.setCursorCol(visualLine.startCol + target.index);
++			return { handled: true, focus: true };
++		}
+ 		let visibleColumn = 0;
+ 		let targetIndex = chunk.length;
+ 		let lastGraphemeIndex = 0;
+@@ -1006,6 +1017,7 @@ export class Editor implements Component, Focusable {
+ 			} else {
+ 				// Line needs wrapping - use word-aware wrapping
+ 				const chunks = wordWrapLine(line, contentWidth, [...this.segment(line, "grapheme")]);
++				const bidiDirection = useVisualBidi() && needsBidi(line) ? layoutBidi(line).direction : undefined;
+ 
+ 				for (let chunkIndex = 0; chunkIndex < chunks.length; chunkIndex++) {
+ 					const chunk = chunks[chunkIndex];
+@@ -1042,12 +1054,14 @@ export class Editor implements Component, Focusable {
+ 					if (hasCursorInChunk) {
+ 						layoutLines.push({
+ 							text: chunk.text,
++							bidiDirection,
+ 							hasCursor: true,
+ 							cursorPos: adjustedCursorPos,
+ 						});
+ 					} else {
+ 						layoutLines.push({
+ 							text: chunk.text,
++							bidiDirection,
+ 							hasCursor: false,
+ 						});
+ 					}
+@@ -1460,6 +1474,37 @@ export class Editor implements Component, Focusable {
+ 		const targetVL = visualLines[targetVisualLine];
+ 		if (!(currentVL && targetVL)) return;
+ 
++		const sourceBidi = this.getBidiCarets(currentVL);
++		const targetBidi = this.getBidiCarets(targetVL);
++		if (sourceBidi || targetBidi) {
++			const sourceText = this.state.lines[currentVL.logicalLine]!.slice(
++				currentVL.startCol,
++				currentVL.startCol + currentVL.length,
++			);
++			const sourceOffset = this.state.cursorCol - currentVL.startCol;
++			const column =
++				this.preferredVisualCol ??
++				sourceBidi?.find((caret) => caret.index === sourceOffset)?.column ??
++				visibleWidth(sourceText.slice(0, sourceOffset));
++			const targetText = this.state.lines[targetVL.logicalLine]!.slice(
++				targetVL.startCol,
++				targetVL.startCol + targetVL.length,
++			);
++			const fallback = [...this.segment(targetText, "grapheme")].map(({ index }) => ({
++				index,
++				column: visibleWidth(targetText.slice(0, index)),
++			}));
++			if (visualLines[targetVisualLine + 1]?.logicalLine !== targetVL.logicalLine) {
++				fallback.push({ index: targetVL.length, column: visibleWidth(targetText) });
++			}
++			const stops = targetBidi ?? fallback;
++			const target = stops.findLast((caret) => caret.column <= column) ?? stops[0];
++			this.state.cursorLine = targetVL.logicalLine;
++			this.setCursorCol(targetVL.startCol + (target?.index ?? 0));
++			this.preferredVisualCol = column;
++			return;
++		}
++
+ 		// When the cursor was snapped to a segment start, resolve the pre-snap
+ 		// position against the VL it belongs to. This gives the correct visual
+ 		// column even after a resize reshuffles VLs.
+@@ -1866,6 +1911,20 @@ export class Editor implements Component, Focusable {
+ 		return this.findVisualLineAt(visualLines, this.state.cursorLine, this.state.cursorCol);
+ 	}
+ 
++	private getBidiCarets(line: { logicalLine: number; startCol: number; length: number }) {
++		const logical = this.state.lines[line.logicalLine]!;
++		const text = logical.slice(line.startCol, line.startCol + line.length);
++		const direction =
++			text.length !== logical.length && useVisualBidi() && needsBidi(logical)
++				? layoutBidi(logical).direction
++				: "auto";
++		const carets = visualCarets(text, direction);
++		if (!carets) return undefined;
++		const boundaries = new Set([...this.segment(text, "grapheme")].map(({ index }) => index));
++		if (line.startCol + line.length === logical.length) boundaries.add(text.length);
++		return carets.filter((caret) => boundaries.has(caret.index));
++	}
++
+ 	private moveCursor(deltaLine: number, deltaCol: number): void {
+ 		this.lastAction = null;
+ 		const visualLines = this.buildVisualLineMap(this.lastWidth);
+@@ -1881,8 +1940,16 @@ export class Editor implements Component, Focusable {
+ 
+ 		if (deltaCol !== 0) {
+ 			const currentLine = this.state.lines[this.state.cursorLine] || "";
+-
+-			if (deltaCol > 0) {
++			const line = visualLines[currentVisualLine];
++			const carets = line && this.getBidiCarets(line);
++			if (carets) {
++				const index = carets.findIndex((caret) => caret.index === this.state.cursorCol - line.startCol);
++				const target = carets[index + deltaCol];
++				if (target) this.setCursorCol(line.startCol + target.index);
++				else if (visualLines[currentVisualLine + deltaCol]) {
++					this.moveToVisualLine(visualLines, currentVisualLine, currentVisualLine + deltaCol);
++				}
++			} else if (deltaCol > 0) {
+ 				// Moving right - move by one grapheme (handles emojis, combining characters, etc.)
+ 				if (this.state.cursorCol < currentLine.length) {
+ 					const afterCursor = currentLine.slice(this.state.cursorCol);
+diff --git a/packages/tui/src/components/input.ts b/packages/tui/src/components/input.ts
+index b7b74d5..2c590f6 100644
+--- a/packages/tui/src/components/input.ts
++++ b/packages/tui/src/components/input.ts
+@@ -1,3 +1,4 @@
++import { visualCarets } from "../bidi-layout.ts";
+ import { getKeybindings } from "../keybindings.ts";
+ import { decodePrintableKey } from "../keys.ts";
+ import { KillRing } from "../kill-ring.ts";
+@@ -173,8 +174,18 @@ export class Input implements Component, Focusable {
+ 			return;
+ 		}
+ 
+-		// Cursor movement
+-		if (kb.matches(data, "tui.editor.cursorLeft")) {
++		// Horizontal navigation uses visible columns; edits still use logical grapheme offsets.
++		const left = kb.matches(data, "tui.editor.cursorLeft");
++		const right = kb.matches(data, "tui.editor.cursorRight");
++		const carets = left || right ? visualCarets(this.value) : undefined;
++		if (carets) {
++			const index = carets.findIndex((caret) => caret.index === this.cursor);
++			this.cursor = carets[index + (left ? -1 : 1)]?.index ?? this.cursor;
++			this.lastAction = null;
++			return;
++		}
++
++		if (left) {
+ 			this.lastAction = null;
+ 			if (this.cursor > 0) {
+ 				const beforeCursor = this.value.slice(0, this.cursor);
+@@ -185,7 +196,7 @@ export class Input implements Component, Focusable {
+ 			return;
+ 		}
+ 
+-		if (kb.matches(data, "tui.editor.cursorRight")) {
++		if (right) {
+ 			this.lastAction = null;
+ 			if (this.cursor < this.value.length) {
+ 				const afterCursor = this.value.slice(this.cursor);
+@@ -241,6 +252,12 @@ export class Input implements Component, Focusable {
+ 		if (event.type !== "press" || event.button !== "left" || event.y !== 0) return undefined;
+ 		const visibleColumn = Math.max(0, event.x - 2);
+ 		const targetColumn = this.renderedStartColumn + visibleColumn;
++		const carets = visualCarets(this.value);
++		if (carets) {
++			this.cursor = (carets.findLast((caret) => caret.column <= targetColumn) ?? carets[0]!).index;
++			this.lastAction = null;
++			return { handled: true, focus: true };
++		}
+ 		let currentColumn = 0;
+ 		this.cursor = this.value.length;
+ 		for (const grapheme of segmenter.segment(this.value)) {
+diff --git a/packages/tui/src/components/markdown.ts b/packages/tui/src/components/markdown.ts
+index 8c997bf..92a5e48 100644
+--- a/packages/tui/src/components/markdown.ts
++++ b/packages/tui/src/components/markdown.ts
+@@ -1,9 +1,10 @@
+ import { Marked, type Token, Tokenizer, type TokenizerExtension, type Tokens, type TokensList } from "marked";
+ import markedCjkFriendly from "marked-cjk-friendly";
++import { wrapBidiTextWithAnsi as wrapTextWithAnsi } from "../bidi-terminal.ts";
+ import { renderLatex } from "../latex.ts";
+ import { getCapabilities, hyperlink, isImageLine } from "../terminal-image.ts";
+ import type { Component } from "../tui.ts";
+-import { applyBackgroundToLine, cjkPunctuationRegex, flattenLines, visibleWidth, wrapTextWithAnsi } from "../utils.ts";
++import { applyBackgroundToLine, cjkPunctuationRegex, flattenLines, visibleWidth } from "../utils.ts";
+ 
+ const STRICT_STRIKETHROUGH_REGEX = /^(~~)(?=[^\s~])((?:\\.|[^\\])*?(?:\\.|[^\s~\\]))\1(?=[^~]|$)/;
+ 
+diff --git a/packages/tui/src/components/text.ts b/packages/tui/src/components/text.ts
+index 26740c5..214244d 100644
+--- a/packages/tui/src/components/text.ts
++++ b/packages/tui/src/components/text.ts
+@@ -1,5 +1,6 @@
++import { wrapBidiTextWithAnsi } from "../bidi-terminal.ts";
+ import type { Component } from "../tui.ts";
+-import { applyBackgroundToLine, flattenLines, visibleWidth, wrapTextWithAnsi } from "../utils.ts";
++import { applyBackgroundToLine, flattenLines, visibleWidth } from "../utils.ts";
+ 
+ /**
+  * Text component - displays multi-line text with word wrapping
+@@ -72,7 +73,7 @@ export class Text implements Component {
+ 		const contentWidth = Math.max(1, width - paddingX * 2);
+ 
+ 		// Wrap text (this preserves ANSI codes but does NOT pad)
+-		const wrappedLines = wrapTextWithAnsi(normalizedText, contentWidth);
++		const wrappedLines = wrapBidiTextWithAnsi(normalizedText, contentWidth);
+ 
+ 		// Add margins and background to each line
+ 		const leftMargin = " ".repeat(paddingX);
+diff --git a/packages/tui/src/index.ts b/packages/tui/src/index.ts
+index c3d6a26..342a9e9 100644
+--- a/packages/tui/src/index.ts
++++ b/packages/tui/src/index.ts
+@@ -1,5 +1,8 @@
+ // Core TUI interfaces and classes
+ 
++/** Feature probe for the separately distributed Pi Arabic extension. */
++export const PI_ARABIC_TUI_API = 1;
++
+ export { Marked, type Token, type Tokens } from "marked";
+ // Autocomplete support
+ export {
+diff --git a/packages/tui/src/stdin-buffer.ts b/packages/tui/src/stdin-buffer.ts
+index 9682421..119fd2f 100644
+--- a/packages/tui/src/stdin-buffer.ts
++++ b/packages/tui/src/stdin-buffer.ts
+@@ -17,6 +17,7 @@
+  * MIT License - Copyright (c) 2025 opentui
+  */
+ 
++import { StringDecoder } from "node:string_decoder";
+ import { EventEmitter } from "events";
+ 
+ const ESC = "\x1b";
+@@ -269,9 +270,10 @@ function extractCompleteSequences(buffer: string): { sequences: string[]; remain
+ 				return { sequences, remainder: remaining };
+ 			}
+ 		} else {
+-			// Not an escape sequence - take a single character
+-			sequences.push(remaining[0]!);
+-			pos++;
++			// A printable key is one Unicode code point, not one UTF-16 code unit.
++			const length = remaining.codePointAt(0)! > 0xffff ? 2 : 1;
++			sequences.push(remaining.slice(0, length));
++			pos += length;
+ 		}
+ 	}
+ 
+@@ -304,6 +306,7 @@ export type StdinBufferEventMap = {
+  */
+ export class StdinBuffer extends EventEmitter<StdinBufferEventMap> {
+ 	private buffer: string = "";
++	private readonly decoder = new StringDecoder("utf8");
+ 	private timeout: ReturnType<typeof setTimeout> | null = null;
+ 	private readonly timeoutMs: number;
+ 	private readonly escapeTimeoutMs: number;
+@@ -320,26 +323,17 @@ export class StdinBuffer extends EventEmitter<StdinBufferEventMap> {
+ 	}
+ 
+ 	public process(data: string | Buffer): void {
+-		// Clear any pending timeout
++		const str = Buffer.isBuffer(data) ? this.decoder.write(data) : this.decoder.end() + data;
++		if (str.length === 0 && data.length > 0) return; // Incomplete UTF-8; wait for the next bytes.
++		this.processText(str);
++	}
++
++	private processText(str: string): void {
+ 		if (this.timeout) {
+ 			clearTimeout(this.timeout);
+ 			this.timeout = null;
+ 		}
+ 
+-		// Handle high-byte conversion (for compatibility with parseKeypress)
+-		// If buffer has single byte > 127, convert to ESC + (byte - 128)
+-		let str: string;
+-		if (Buffer.isBuffer(data)) {
+-			if (data.length === 1 && data[0]! > 127) {
+-				const byte = data[0]! - 128;
+-				str = `\x1b${String.fromCharCode(byte)}`;
+-			} else {
+-				str = data.toString();
+-			}
+-		} else {
+-			str = data;
+-		}
+-
+ 		if (str.length === 0 && this.buffer.length === 0) {
+ 			this.emitDataSequence("");
+ 			return;
+@@ -355,22 +349,7 @@ export class StdinBuffer extends EventEmitter<StdinBufferEventMap> {
+ 			this.pasteBuffer += this.buffer;
+ 			this.pasteTail = searched.slice(1 - BRACKETED_PASTE_END.length);
+ 			this.buffer = "";
+-
+-			if (endIndex !== -1) {
+-				const pastedContent = this.pasteBuffer.slice(0, endIndex);
+-				const remaining = this.pasteBuffer.slice(endIndex + BRACKETED_PASTE_END.length);
+-
+-				this.pasteMode = false;
+-				this.pasteBuffer = "";
+-				this.pasteTail = "";
+-				this.pendingKittyPrintableCodepoint = undefined;
+-
+-				this.emit("paste", pastedContent);
+-
+-				if (remaining.length > 0) {
+-					this.process(remaining);
+-				}
+-			}
++			if (endIndex !== -1) this.finishPaste(endIndex);
+ 			return;
+ 		}
+ 
+@@ -392,21 +371,7 @@ export class StdinBuffer extends EventEmitter<StdinBufferEventMap> {
+ 			this.buffer = "";
+ 
+ 			const endIndex = this.pasteBuffer.indexOf(BRACKETED_PASTE_END);
+-			if (endIndex !== -1) {
+-				const pastedContent = this.pasteBuffer.slice(0, endIndex);
+-				const remaining = this.pasteBuffer.slice(endIndex + BRACKETED_PASTE_END.length);
+-
+-				this.pasteMode = false;
+-				this.pasteBuffer = "";
+-				this.pasteTail = "";
+-				this.pendingKittyPrintableCodepoint = undefined;
+-
+-				this.emit("paste", pastedContent);
+-
+-				if (remaining.length > 0) {
+-					this.process(remaining);
+-				}
+-			}
++			if (endIndex !== -1) this.finishPaste(endIndex);
+ 			return;
+ 		}
+ 
+@@ -432,7 +397,7 @@ export class StdinBuffer extends EventEmitter<StdinBufferEventMap> {
+ 						// Recover the Alt key and reparse its tail so batched text,
+ 						// Enter, and control keys are not swallowed as one event.
+ 						this.emitDataSequence(sequence.slice(0, 2));
+-						this.process(sequence.slice(2));
++						this.processText(sequence.slice(2));
+ 					} else {
+ 						this.emitDataSequence(sequence);
+ 					}
+@@ -441,8 +406,20 @@ export class StdinBuffer extends EventEmitter<StdinBufferEventMap> {
+ 		}
+ 	}
+ 
++	private finishPaste(endIndex: number): void {
++		const pastedContent = this.pasteBuffer.slice(0, endIndex);
++		const remaining = this.pasteBuffer.slice(endIndex + BRACKETED_PASTE_END.length);
++		this.pasteMode = false;
++		this.pasteBuffer = "";
++		this.pasteTail = "";
++		this.pendingKittyPrintableCodepoint = undefined;
++		this.emit("paste", pastedContent);
++		if (remaining.length > 0) this.processText(remaining);
++	}
++
+ 	private emitDataSequence(sequence: string): void {
+-		const rawCodepoint = sequence.length === 1 ? sequence.codePointAt(0) : undefined;
++		const first = sequence.codePointAt(0);
++		const rawCodepoint = first !== undefined && sequence.length === (first > 0xffff ? 2 : 1) ? first : undefined;
+ 		if (rawCodepoint !== undefined && rawCodepoint === this.pendingKittyPrintableCodepoint) {
+ 			this.pendingKittyPrintableCodepoint = undefined;
+ 			return;
+@@ -474,6 +451,7 @@ export class StdinBuffer extends EventEmitter<StdinBufferEventMap> {
+ 			this.timeout = null;
+ 		}
+ 		this.buffer = "";
++		this.decoder.end();
+ 		this.pasteMode = false;
+ 		this.pasteBuffer = "";
+ 		this.pasteTail = "";
+diff --git a/packages/tui/src/tui-alt-screen.ts b/packages/tui/src/tui-alt-screen.ts
+index 439540e..0975828 100644
+--- a/packages/tui/src/tui-alt-screen.ts
++++ b/packages/tui/src/tui-alt-screen.ts
+@@ -4,6 +4,8 @@ import {
+ 	type AltScreenSearchMatch,
+ 	getAltScreenSearchMatchKey,
+ } from "./alt-screen-search.ts";
++import { copyBidiCells } from "./bidi-layout.ts";
++import { layoutTerminalRow } from "./bidi-terminal.ts";
+ import { AltScreenFlashContainer } from "./components/alt-screen-flash.ts";
+ import { ScrollView } from "./components/scroll-view.ts";
+ import { getKeybindings } from "./keybindings.ts";
+@@ -214,6 +216,7 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 	readonly [VIEWPORT_TUI] = true as const;
+ 	private previousScreen: string[] = [];
+ 	private lastDocument: string[] = [];
++	private previousLogicalScreen: readonly string[] = [];
+ 	private previousScreenWidth = 0;
+ 	private previousScreenHeight = 0;
+ 	private layoutRoot: Component | undefined;
+@@ -418,7 +421,7 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 		} else {
+ 			const width = Math.max(1, this.terminal.columns);
+ 			const documentLines = this.resolveFakeCursors(this.render(width)).map((line) =>
+-				line.replace(OSC133_ZONE_PREFIX, ""),
++				this.renderBidiRow(line.replace(OSC133_ZONE_PREFIX, "")),
+ 			);
+ 			this.lastDocument = this.applyLineResets(documentLines.map((line) => line.replaceAll(CURSOR_MARKER, ""))).map(
+ 				(line) => (isImageLine(line) || visibleWidth(line) <= width ? line : sliceByColumn(line, 0, width, true)),
+@@ -504,6 +507,7 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 
+ 	protected override resetRenderState(): void {
+ 		this.previousScreen = [];
++		this.previousLogicalScreen = [];
+ 		this.previousScreenWidth = 0;
+ 		this.previousScreenHeight = 0;
+ 		this.currentLayout = undefined;
+@@ -1193,7 +1197,7 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 	private getSelectionSourceLine(point: SelectionPoint): string {
+ 		if (point.scrollView && this.currentLayout) {
+ 			const lines = getScrollViewBox(this.currentLayout, point.scrollView)?.scrollContentLines;
+-			if (lines) return lines[point.row] ?? "";
++			if (lines) return this.renderBidiRow((lines[point.row] ?? "").replace(OSC133_ZONE_PREFIX, ""));
+ 		}
+ 		return this.previousScreen[point.row] ?? "";
+ 	}
+@@ -1465,7 +1469,7 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 	private getActiveSelectionText(): string | undefined {
+ 		const selection = this.getSelectionBounds();
+ 		if (!selection) return undefined;
+-		let sourceLines: readonly string[] = this.previousScreen;
++		let sourceLines: readonly string[] = this.hasOverlay() ? this.previousScreen : this.previousLogicalScreen;
+ 		if (selection.start.scrollView) {
+ 			if (!this.currentLayout) return undefined;
+ 			const box = getScrollViewBox(this.currentLayout, selection.start.scrollView);
+@@ -1474,13 +1478,15 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 		}
+ 		const lines: string[] = [];
+ 		for (let row = selection.start.row; row <= selection.end.row; row++) {
+-			const line = sourceLines[row] ?? "";
+-			const columns = this.getSelectionColumns(line, row, selection);
+-			lines.push(
+-				stripTerminalSequences(
+-					sliceByColumn(line, columns.start, Math.max(0, columns.end - columns.start), true),
+-				).trimEnd(),
+-			);
++			const line = (sourceLines[row] ?? "").replace(OSC133_ZONE_PREFIX, "");
++			const bidiRow = this.hasOverlay() ? undefined : layoutTerminalRow(line);
++			const columns = this.getSelectionColumns(bidiRow?.text ?? line, row, selection);
++			const selected = bidiRow
++				? copyBidiCells(bidiRow.cells, columns.start, columns.end)
++				: stripTerminalSequences(
++						sliceByColumn(line, columns.start, Math.max(0, columns.end - columns.start), true),
++					);
++			lines.push(selected.trimEnd());
+ 		}
+ 		const text = lines.join("\n");
+ 		return text.length === 0 ? undefined : text;
+@@ -1674,7 +1680,7 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 		const row = clip.y + clip.height - 1;
+ 		if (row >= screen.length || isImageLine(screen[row] ?? "")) return screen;
+ 		const scrollbarColumn = box ? getScrollbarGeometry(box)?.column : undefined;
+-		const label = truncateToWidth(this.scrollToEndIndicator(), clip.width, "");
++		const label = this.renderBidiRow(truncateToWidth(this.scrollToEndIndicator(), clip.width, ""));
+ 		const labelWidth = visibleWidth(label);
+ 		const column = clip.x + Math.floor((clip.width - labelWidth) / 2);
+ 		const rightEdge = scrollbarColumn ?? clip.x + clip.width;
+@@ -1694,7 +1700,7 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 		const result = [...screen];
+ 		while (result.length < height) result.push("");
+ 		for (let row = 0; row < flashLines.length; row++) {
+-			const line = flashLines[row]!;
++			const line = this.renderBidiRow(flashLines[row]!);
+ 			const flashWidth = visibleWidth(line);
+ 			if (flashWidth === 0) continue;
+ 			result[row] = compositeTuiLine(result[row] ?? "", line, width - flashWidth, flashWidth, width);
+@@ -1715,8 +1721,11 @@ export class TuiAltScreen extends TuiBase implements ViewportTUI {
+ 			nextLayout = renderLayoutFrame(root, width, height, requestViewRender, nextLayout.renderCache);
+ 		}
+ 		// Resolve fake cursors before highlighting and compositing, which only track SGR codes
+-		let screen = this.resolveFakeCursors(nextLayout.lines.map((line) => line.replace(OSC133_ZONE_PREFIX, "")));
+-		screen = this.applySearchHighlights(screen, nextLayout);
++		const logicalScreen = this.resolveFakeCursors(
++			nextLayout.lines.map((line) => line.replace(OSC133_ZONE_PREFIX, "")),
++		);
++		this.previousLogicalScreen = logicalScreen.slice(-height);
++		let screen = this.applySearchHighlights(logicalScreen, nextLayout).map((line) => this.renderBidiRow(line));
+ 		screen = this.compositeScrollToEndIndicator(screen, nextLayout, width);
+ 		screen = this.compositeOverlays(screen, width, height);
+ 		if (screen.length > height) screen = screen.slice(screen.length - height);
+diff --git a/packages/tui/src/tui-main-screen.ts b/packages/tui/src/tui-main-screen.ts
+index fae22ea..b8694d1 100644
+--- a/packages/tui/src/tui-main-screen.ts
++++ b/packages/tui/src/tui-main-screen.ts
+@@ -266,7 +266,9 @@ export class TuiMainScreen extends TuiBase implements TUI {
+ 		// Render all components to get new lines
+ 		// Resolve fake cursors before compositing so overlays and line slicing see plain SGR codes
+ 		// Drop OSC 133 markers: the terminal reads 133;A as a new shell prompt, which ends program status (OSC 7501)
+-		let newLines = this.resolveFakeCursors(this.render(width).map((line) => line.replace(OSC133_ZONE_PREFIX, "")));
++		let newLines = this.resolveFakeCursors(
++			this.render(width).map((line) => line.replace(OSC133_ZONE_PREFIX, "")),
++		).map((line) => this.renderBidiRow(line));
+ 
+ 		// Composite overlays into the rendered lines (before differential compare)
+ 		if (this.hasOverlayEntries) {
+diff --git a/packages/tui/src/tui.ts b/packages/tui/src/tui.ts
+index 6672529..7c50805 100644
+--- a/packages/tui/src/tui.ts
++++ b/packages/tui/src/tui.ts
+@@ -3,6 +3,7 @@
+  */
+ 
+ import { performance } from "node:perf_hooks";
++import { BidiRowCache } from "./bidi-terminal.ts";
+ import { isKeyRelease, matchesKey } from "./keys.ts";
+ import type { Terminal } from "./terminal.ts";
+ import {
+@@ -650,6 +651,12 @@ export abstract class TuiBase extends Container implements TUI {
+ 
+ 	protected abstract doRender(): void;
+ 
++	private readonly bidiRows = new BidiRowCache();
++
++	protected renderBidiRow(line: string): string {
++		return isImageLine(line) ? line : this.bidiRows.render(line);
++	}
++
+ 	protected resetRenderState(): void {}
+ 
+ 	protected beforeTerminalStart(): void {}
+@@ -1528,7 +1535,7 @@ export abstract class TuiBase extends Container implements TUI {
+ 			const { width, maxHeight } = this.resolveOverlayLayout(options, 0, termWidth, termHeight);
+ 
+ 			// Render component at calculated width
+-			let overlayLines = this.resolveFakeCursors(component.render(width));
++			let overlayLines = this.resolveFakeCursors(component.render(width)).map((line) => this.renderBidiRow(line));
+ 
+ 			// Apply maxHeight if specified
+ 			if (maxHeight !== undefined && overlayLines.length > maxHeight) {
+diff --git a/packages/tui/src/utils.ts b/packages/tui/src/utils.ts
+index 8e413fe..04147ef 100644
+--- a/packages/tui/src/utils.ts
++++ b/packages/tui/src/utils.ts
+@@ -676,7 +676,7 @@ function getActiveOsc8Close(prefix: string): string {
+ /**
+  * Track active ANSI SGR codes to preserve styling across line breaks.
+  */
+-class AnsiCodeTracker {
++export class AnsiCodeTracker {
+ 	// Track individual attributes separately so we can reset them specifically
+ 	private bold = false;
+ 	private dim = false;
+@@ -1034,7 +1034,11 @@ export function flattenLines(lines: readonly string[]): void {
+ 	for (const line of lines) Number(line);
+ }
+ 
+-export function wrapTextWithAnsi(text: string, width: number): string[] {
++export function wrapTextWithAnsi(
++	text: string,
++	width: number,
++	annotate?: (logicalLine: string, wrapped: string[]) => string[],
++): string[] {
+ 	if (!text) {
+ 		return [""];
+ 	}
+@@ -1049,7 +1053,7 @@ export function wrapTextWithAnsi(text: string, width: number): string[] {
+ 		// Prepend active ANSI codes from previous lines (except for first line)
+ 		const prefix = result.length > 0 ? tracker.getActiveCodes() : "";
+ 		const wrappedLines = wrapSingleLine(prefix + inputLine, width);
+-		for (const wrappedLine of wrappedLines) {
++		for (const wrappedLine of annotate?.(inputLine, wrappedLines) ?? wrappedLines) {
+ 			result.push(wrappedLine);
+ 		}
+ 		// Update tracker with codes from this line for next iteration
+diff --git a/packages/tui/test/stdin-buffer.test.ts b/packages/tui/test/stdin-buffer.test.ts
+index 4bfcb02..6d90ac3 100644
+--- a/packages/tui/test/stdin-buffer.test.ts
++++ b/packages/tui/test/stdin-buffer.test.ts
+@@ -26,6 +26,22 @@ describe("StdinBuffer", () => {
+ 
+ 	afterEach(() => buffer.destroy());
+ 
++	it("keeps Arabic UTF-8 byte fragments and astral characters out of escape/key parsing", () => {
++		const bytes = Buffer.from("گَ🧪");
++		for (const byte of bytes) buffer.process(Buffer.of(byte));
++		assert.deepStrictEqual(emittedSequences, ["گ", "َ", "🧪"]);
++	});
++
++	it("retains an incomplete UTF-8 key after a bracketed paste and another key", () => {
++		const pasted: string[] = [];
++		buffer.on("paste", (text) => pasted.push(text));
++		const bytes = Buffer.from("\x1b[200~مرحبا\x1b[201~xگ");
++		buffer.process(bytes.subarray(0, -1));
++		buffer.process(bytes.subarray(-1));
++		assert.deepStrictEqual(pasted, ["مرحبا"]);
++		assert.deepStrictEqual(emittedSequences, ["x", "گ"]);
++	});
++
+ 	// Helper to process data through the buffer
+ 	function processInput(data: string | Buffer): void {
+ 		buffer.process(data);
+diff --git a/packages/tui/src/arabic-data.ts b/packages/tui/src/arabic-data.ts
+new file mode 100644
+index 0000000..8d044b8
+--- /dev/null
++++ b/packages/tui/src/arabic-data.ts
+@@ -0,0 +1,89 @@
++// Generated by scripts/generate-tui-arabic-data.mjs; do not edit.
++// Unicode Character Database 17.0.0 (Unicode-3.0); see unicode-data-license.txt.
++
++export const arabicForms = new Map<number, readonly number[]>([
++	[0x621, [0xfe80]],
++	[0x622, [0xfe81, 0xfe82]],
++	[0x623, [0xfe83, 0xfe84]],
++	[0x624, [0xfe85, 0xfe86]],
++	[0x625, [0xfe87, 0xfe88]],
++	[0x626, [0xfe89, 0xfe8a, 0xfe8b, 0xfe8c]],
++	[0x627, [0xfe8d, 0xfe8e]],
++	[0x628, [0xfe8f, 0xfe90, 0xfe91, 0xfe92]],
++	[0x629, [0xfe93, 0xfe94]],
++	[0x62a, [0xfe95, 0xfe96, 0xfe97, 0xfe98]],
++	[0x62b, [0xfe99, 0xfe9a, 0xfe9b, 0xfe9c]],
++	[0x62c, [0xfe9d, 0xfe9e, 0xfe9f, 0xfea0]],
++	[0x62d, [0xfea1, 0xfea2, 0xfea3, 0xfea4]],
++	[0x62e, [0xfea5, 0xfea6, 0xfea7, 0xfea8]],
++	[0x62f, [0xfea9, 0xfeaa]],
++	[0x630, [0xfeab, 0xfeac]],
++	[0x631, [0xfead, 0xfeae]],
++	[0x632, [0xfeaf, 0xfeb0]],
++	[0x633, [0xfeb1, 0xfeb2, 0xfeb3, 0xfeb4]],
++	[0x634, [0xfeb5, 0xfeb6, 0xfeb7, 0xfeb8]],
++	[0x635, [0xfeb9, 0xfeba, 0xfebb, 0xfebc]],
++	[0x636, [0xfebd, 0xfebe, 0xfebf, 0xfec0]],
++	[0x637, [0xfec1, 0xfec2, 0xfec3, 0xfec4]],
++	[0x638, [0xfec5, 0xfec6, 0xfec7, 0xfec8]],
++	[0x639, [0xfec9, 0xfeca, 0xfecb, 0xfecc]],
++	[0x63a, [0xfecd, 0xfece, 0xfecf, 0xfed0]],
++	[0x641, [0xfed1, 0xfed2, 0xfed3, 0xfed4]],
++	[0x642, [0xfed5, 0xfed6, 0xfed7, 0xfed8]],
++	[0x643, [0xfed9, 0xfeda, 0xfedb, 0xfedc]],
++	[0x644, [0xfedd, 0xfede, 0xfedf, 0xfee0]],
++	[0x645, [0xfee1, 0xfee2, 0xfee3, 0xfee4]],
++	[0x646, [0xfee5, 0xfee6, 0xfee7, 0xfee8]],
++	[0x647, [0xfee9, 0xfeea, 0xfeeb, 0xfeec]],
++	[0x648, [0xfeed, 0xfeee]],
++	[0x649, [0xfeef, 0xfef0, 0xfbe8, 0xfbe9]],
++	[0x64a, [0xfef1, 0xfef2, 0xfef3, 0xfef4]],
++	[0x671, [0xfb50, 0xfb51]],
++	[0x677, [0xfbdd]],
++	[0x679, [0xfb66, 0xfb67, 0xfb68, 0xfb69]],
++	[0x67a, [0xfb5e, 0xfb5f, 0xfb60, 0xfb61]],
++	[0x67b, [0xfb52, 0xfb53, 0xfb54, 0xfb55]],
++	[0x67e, [0xfb56, 0xfb57, 0xfb58, 0xfb59]],
++	[0x67f, [0xfb62, 0xfb63, 0xfb64, 0xfb65]],
++	[0x680, [0xfb5a, 0xfb5b, 0xfb5c, 0xfb5d]],
++	[0x683, [0xfb76, 0xfb77, 0xfb78, 0xfb79]],
++	[0x684, [0xfb72, 0xfb73, 0xfb74, 0xfb75]],
++	[0x686, [0xfb7a, 0xfb7b, 0xfb7c, 0xfb7d]],
++	[0x687, [0xfb7e, 0xfb7f, 0xfb80, 0xfb81]],
++	[0x688, [0xfb88, 0xfb89]],
++	[0x68c, [0xfb84, 0xfb85]],
++	[0x68d, [0xfb82, 0xfb83]],
++	[0x68e, [0xfb86, 0xfb87]],
++	[0x691, [0xfb8c, 0xfb8d]],
++	[0x698, [0xfb8a, 0xfb8b]],
++	[0x6a4, [0xfb6a, 0xfb6b, 0xfb6c, 0xfb6d]],
++	[0x6a6, [0xfb6e, 0xfb6f, 0xfb70, 0xfb71]],
++	[0x6a9, [0xfb8e, 0xfb8f, 0xfb90, 0xfb91]],
++	[0x6ad, [0xfbd3, 0xfbd4, 0xfbd5, 0xfbd6]],
++	[0x6af, [0xfb92, 0xfb93, 0xfb94, 0xfb95]],
++	[0x6b1, [0xfb9a, 0xfb9b, 0xfb9c, 0xfb9d]],
++	[0x6b3, [0xfb96, 0xfb97, 0xfb98, 0xfb99]],
++	[0x6ba, [0xfb9e, 0xfb9f]],
++	[0x6bb, [0xfba0, 0xfba1, 0xfba2, 0xfba3]],
++	[0x6be, [0xfbaa, 0xfbab, 0xfbac, 0xfbad]],
++	[0x6c0, [0xfba4, 0xfba5]],
++	[0x6c1, [0xfba6, 0xfba7, 0xfba8, 0xfba9]],
++	[0x6c5, [0xfbe0, 0xfbe1]],
++	[0x6c6, [0xfbd9, 0xfbda]],
++	[0x6c7, [0xfbd7, 0xfbd8]],
++	[0x6c8, [0xfbdb, 0xfbdc]],
++	[0x6c9, [0xfbe2, 0xfbe3]],
++	[0x6cb, [0xfbde, 0xfbdf]],
++	[0x6cc, [0xfbfc, 0xfbfd, 0xfbfe, 0xfbff]],
++	[0x6d0, [0xfbe4, 0xfbe5, 0xfbe6, 0xfbe7]],
++	[0x6d2, [0xfbae, 0xfbaf]],
++	[0x6d3, [0xfbb0, 0xfbb1]],
++]);
++
++export const joiningRanges = {
++	C: "0640 07FA 0883-0885 180A 200D",
++	D: "0620 0626 0628 062A-062E 0633-063F 0641-0647 0649-064A 066E-066F 0678-0687 069A-06BF 06C1-06C2 06CC 06CE 06D0-06D1 06FA-06FC 06FF 0712-0714 071A-071D 071F-0727 0729 072B 072D-072E 074E-0758 075C-076A 076D-0770 0772 0775-0777 077A-077F 07CA-07EA 0841-0845 0848 084A-0853 0855 0860 0862-0865 0868 0886 0889-088D 088F 08A0-08A9 08AF-08B0 08B3-08B8 08BA-08C8 1807 1820-1842 1843 1844-1878 1887-18A8 18AA A840-A871 10AC0-10AC4 10AD3-10AD6 10AD8-10ADC 10ADE-10AE0 10AEB-10AEE 10B80 10B82 10B86-10B88 10B8A-10B8B 10B8D 10B90 10BAD-10BAE 10D01-10D21 10D23 10EC3-10EC4 10EC6-10EC7 10F30-10F32 10F34-10F44 10F51-10F53 10F70-10F73 10F76-10F81 10FB0 10FB2-10FB3 10FB8 10FBB-10FBC 10FBE-10FBF 10FC1 10FC4 10FCA 1E900-1E943",
++	L: "A872 10ACD 10AD7 10D00 10FCB",
++	R: "0622-0625 0627 0629 062F-0632 0648 0671-0673 0675-0677 0688-0699 06C0 06C3-06CB 06CD 06CF 06D2-06D3 06D5 06EE-06EF 0710 0715-0719 071E 0728 072A 072C 072F 074D 0759-075B 076B-076C 0771 0773-0774 0778-0779 0840 0846-0847 0849 0854 0856-0858 0867 0869-086A 0870-0882 088E 08AA-08AC 08AE 08B1-08B2 08B9 10AC5 10AC7 10AC9-10ACA 10ACE-10AD2 10ADD 10AE1 10AE4 10AEF 10B81 10B83-10B85 10B89 10B8C 10B8E-10B8F 10B91 10BA9-10BAC 10D22 10EC2 10F33 10F54 10F74-10F75 10FB4-10FB6 10FB9-10FBA 10FBD 10FC2-10FC3 10FC9",
++	T: "00AD 0300-036F 0483-0487 0488-0489 0591-05BD 05BF 05C1-05C2 05C4-05C5 05C7 0610-061A 061C 064B-065F 0670 06D6-06DC 06DF-06E4 06E7-06E8 06EA-06ED 070F 0711 0730-074A 07A6-07B0 07EB-07F3 07FD 0816-0819 081B-0823 0825-0827 0829-082D 0859-085B 0897-089F 08CA-08E1 08E3-0902 093A 093C 0941-0948 094D 0951-0957 0962-0963 0981 09BC 09C1-09C4 09CD 09E2-09E3 09FE 0A01-0A02 0A3C 0A41-0A42 0A47-0A48 0A4B-0A4D 0A51 0A70-0A71 0A75 0A81-0A82 0ABC 0AC1-0AC5 0AC7-0AC8 0ACD 0AE2-0AE3 0AFA-0AFF 0B01 0B3C 0B3F 0B41-0B44 0B4D 0B55-0B56 0B62-0B63 0B82 0BC0 0BCD 0C00 0C04 0C3C 0C3E-0C40 0C46-0C48 0C4A-0C4D 0C55-0C56 0C62-0C63 0C81 0CBC 0CBF 0CC6 0CCC-0CCD 0CE2-0CE3 0D00-0D01 0D3B-0D3C 0D41-0D44 0D4D 0D62-0D63 0D81 0DCA 0DD2-0DD4 0DD6 0E31 0E34-0E3A 0E47-0E4E 0EB1 0EB4-0EBC 0EC8-0ECE 0F18-0F19 0F35 0F37 0F39 0F71-0F7E 0F80-0F84 0F86-0F87 0F8D-0F97 0F99-0FBC 0FC6 102D-1030 1032-1037 1039-103A 103D-103E 1058-1059 105E-1060 1071-1074 1082 1085-1086 108D 109D 135D-135F 1712-1714 1732-1733 1752-1753 1772-1773 17B4-17B5 17B7-17BD 17C6 17C9-17D3 17DD 180B-180D 180F 1885-1886 18A9 1920-1922 1927-1928 1932 1939-193B 1A17-1A18 1A1B 1A56 1A58-1A5E 1A60 1A62 1A65-1A6C 1A73-1A7C 1A7F 1AB0-1ABD 1ABE 1ABF-1ADD 1AE0-1AEB 1B00-1B03 1B34 1B36-1B3A 1B3C 1B42 1B6B-1B73 1B80-1B81 1BA2-1BA5 1BA8-1BA9 1BAB-1BAD 1BE6 1BE8-1BE9 1BED 1BEF-1BF1 1C2C-1C33 1C36-1C37 1CD0-1CD2 1CD4-1CE0 1CE2-1CE8 1CED 1CF4 1CF8-1CF9 1DC0-1DFF 200B 200E-200F 202A-202E 2060-2064 206A-206F 20D0-20DC 20DD-20E0 20E1 20E2-20E4 20E5-20F0 2CEF-2CF1 2D7F 2DE0-2DFF 302A-302D 3099-309A A66F A670-A672 A674-A67D A69E-A69F A6F0-A6F1 A802 A806 A80B A825-A826 A82C A8C4-A8C5 A8E0-A8F1 A8FF A926-A92D A947-A951 A980-A982 A9B3 A9B6-A9B9 A9BC-A9BD A9E5 AA29-AA2E AA31-AA32 AA35-AA36 AA43 AA4C AA7C AAB0 AAB2-AAB4 AAB7-AAB8 AABE-AABF AAC1 AAEC-AAED AAF6 ABE5 ABE8 ABED FB1E FE00-FE0F FE20-FE2F FEFF FFF9-FFFB 101FD 102E0 10376-1037A 10A01-10A03 10A05-10A06 10A0C-10A0F 10A38-10A3A 10A3F 10AE5-10AE6 10D24-10D27 10D69-10D6D 10EAB-10EAC 10EFA-10EFF 10F46-10F50 10F82-10F85 11001 11038-11046 11070 11073-11074 1107F-11081 110B3-110B6 110B9-110BA 110C2 11100-11102 11127-1112B 1112D-11134 11173 11180-11181 111B6-111BE 111C9-111CC 111CF 1122F-11231 11234 11236-11237 1123E 11241 112DF 112E3-112EA 11300-11301 1133B-1133C 11340 11366-1136C 11370-11374 113BB-113C0 113CE 113D0 113D2 113E1-113E2 11438-1143F 11442-11444 11446 1145E 114B3-114B8 114BA 114BF-114C0 114C2-114C3 115B2-115B5 115BC-115BD 115BF-115C0 115DC-115DD 11633-1163A 1163D 1163F-11640 116AB 116AD 116B0-116B5 116B7 1171D 1171F 11722-11725 11727-1172B 1182F-11837 11839-1183A 1193B-1193C 1193E 11943 119D4-119D7 119DA-119DB 119E0 11A01-11A0A 11A33-11A38 11A3B-11A3E 11A47 11A51-11A56 11A59-11A5B 11A8A-11A96 11A98-11A99 11B60 11B62-11B64 11B66 11C30-11C36 11C38-11C3D 11C3F 11C92-11CA7 11CAA-11CB0 11CB2-11CB3 11CB5-11CB6 11D31-11D36 11D3A 11D3C-11D3D 11D3F-11D45 11D47 11D90-11D91 11D95 11D97 11EF3-11EF4 11F00-11F01 11F36-11F3A 11F40 11F42 11F5A 13430-1343F 13440 13447-13455 1611E-16129 1612D-1612F 16AF0-16AF4 16B30-16B36 16F4F 16F8F-16F92 16FE4 1BC9D-1BC9E 1BCA0-1BCA3 1CF00-1CF2D 1CF30-1CF46 1D167-1D169 1D173-1D17A 1D17B-1D182 1D185-1D18B 1D1AA-1D1AD 1D242-1D244 1DA00-1DA36 1DA3B-1DA6C 1DA75 1DA84 1DA9B-1DA9F 1DAA1-1DAAF 1E000-1E006 1E008-1E018 1E01B-1E021 1E023-1E024 1E026-1E02A 1E08F 1E130-1E136 1E2AE 1E2EC-1E2EF 1E4EC-1E4EF 1E5EE-1E5EF 1E6E3 1E6E6 1E6EE-1E6EF 1E6F5 1E8D0-1E8D6 1E944-1E94A 1E94B E0001 E0020-E007F E0100-E01EF",
++} as const;
+diff --git a/packages/tui/src/arabic-shaping.ts b/packages/tui/src/arabic-shaping.ts
+new file mode 100644
+index 0000000..ee5955a
+--- /dev/null
++++ b/packages/tui/src/arabic-shaping.ts
+@@ -0,0 +1,35 @@
++import { arabicForms, joiningRanges } from "./arabic-data.ts";
++
++// Joining_Type defaults to Non_Joining for code points not in the derived table.
++const joiningTypes = new Map<number, string>();
++for (const [type, ranges] of Object.entries(joiningRanges)) {
++	for (const range of ranges.split(" ")) {
++		const [first, last = first] = range.split("-");
++		for (let cp = Number.parseInt(first, 16); cp <= Number.parseInt(last, 16); cp++) joiningTypes.set(cp, type);
++	}
++}
++
++/** Select one-cell contextual forms in logical order. Ligatures must not consume editor cells. */
++export function shapeArabic(points: readonly string[]): string[] {
++	const types = points.map((point) => joiningTypes.get(point.codePointAt(0)!) ?? "U");
++	const result = [...points];
++	let next = "U";
++	// Map the next non-transparent joining type in a single pass, even for long runs of marks.
++	const nextTypes = types.map(() => "U");
++	for (let i = types.length - 1; i >= 0; i--) {
++		nextTypes[i] = next;
++		if (types[i] !== "T") next = types[i]!;
++	}
++	let previous = "U";
++	for (let i = 0; i < types.length; i++) {
++		const type = types[i]!;
++		if (type === "T") continue;
++		const joinsPrevious = "DRC".includes(type) && "DLC".includes(previous);
++		const joinsNext = "DLC".includes(type) && "DRC".includes(nextTypes[i]!);
++		const forms = arabicForms.get(points[i]!.codePointAt(0)!);
++		const form = forms?.[(joinsPrevious ? 1 : 0) + (joinsNext ? 2 : 0)];
++		if (form) result[i] = String.fromCodePoint(form);
++		previous = type;
++	}
++	return result;
++}
+diff --git a/packages/tui/src/bidi-layout.ts b/packages/tui/src/bidi-layout.ts
+new file mode 100644
+index 0000000..97d2337
+--- /dev/null
++++ b/packages/tui/src/bidi-layout.ts
+@@ -0,0 +1,157 @@
++import bidiFactory, { type Bidi, type BidiCharTypeName } from "bidi-js";
++import { shapeArabic } from "./arabic-shaping.ts";
++import { getGraphemeSegmenter, visibleWidth } from "./utils.ts";
++
++// The package's CommonJS entry exports the factory directly; its declaration is ESM-shaped.
++const bidi = (bidiFactory as unknown as () => Bidi)();
++const rtlText = /[\p{Script_Extensions=Arabic}\p{Script=Hebrew}\p{Bidi_Control}]/u;
++const bidiControl = /\p{Bidi_Control}/gu;
++// Keep leading ASCII punctuation attached to technical tokens (notably the slash in an absolute path).
++const technicalToken = /`[^`\n]+`|(?:[a-z][a-z\d+.-]*:\/\/|(?:[a-z]:)?[\\/](?=[\w.]))[\w./\\~%+?&=#:@-]*[\w/\\%#=]/gi;
++
++// bidi-js indexes UTF-16 code units. Proxy astral code points with the same BiDi class so they
++// are not resolved as two unrelated surrogate halves. Keep real characters for output and width.
++const bidiProxy: Partial<Record<BidiCharTypeName, string>> = {
++	L: "a",
++	R: "א",
++	AL: "ب",
++	EN: "0",
++	AN: "٠",
++	NSM: "\u0300",
++	BN: "\u00ad",
++	ON: "!",
++	ES: "+",
++	ET: "$",
++	CS: ",",
++	WS: " ",
++};
++
++/** Whether Pi should emit visual cells instead of delegating BiDi and shaping to the host. */
++export function useVisualBidi(): boolean {
++	const mode = process.env.PI_TUI_BIDI;
++	if (mode === "visual") return true;
++	if (mode === "native" || mode === "off") return false;
++	// VTE has its own BiDi and shaping. Do not infer the outer renderer through a transport.
++	return !(
++		Number(process.env.VTE_VERSION) >= 5800 &&
++		!process.env.TMUX &&
++		!process.env.STY &&
++		!process.env.SSH_CONNECTION &&
++		!process.env.WT_SESSION &&
++		(!process.env.TERM_PROGRAM || process.env.TERM_PROGRAM === "vte")
++	);
++}
++
++export function needsBidi(text: string): boolean {
++	return rtlText.test(text);
++}
++
++export interface BidiCell {
++	/** Logical UTF-16 offset in the supplied text. */
++	index: number;
++	logical: string;
++	visual: string;
++	column: number;
++	width: number;
++	rtl: boolean;
++}
++
++interface BidiLayout {
++	cells: BidiCell[];
++	width: number;
++	direction: "ltr" | "rtl";
++}
++
++/** Layout a text run in terminal-cell order without changing its logical string. */
++export function layoutBidi(text: string, direction: "auto" | "ltr" | "rtl" = "auto"): BidiLayout {
++	const graphemes = [...getGraphemeSegmenter().segment(text)];
++	const points = [...text];
++	const shaped = shapeArabic(points);
++	const isolateStarts = new Set<number>();
++	const isolateEnds = new Set<number>();
++	for (const match of text.matchAll(technicalToken)) {
++		// Arabic inside a code span still needs its own RTL run within the isolate.
++		isolateStarts.add(match.index);
++		isolateEnds.add(match.index + match[0].length);
++	}
++	const sourceAt: number[] = [];
++	const owners: number[] = [];
++	let logicalOffset = 0;
++	let pointIndex = 0;
++	let proxy = "";
++	const append = (value: string, source: number, owner: number) => {
++		proxy += value;
++		sourceAt.push(source);
++		owners.push(owner);
++	};
++	for (let owner = 0; owner < graphemes.length; owner++) {
++		for (const point of graphemes[owner]!.segment) {
++			if (isolateEnds.has(logicalOffset)) append("\u2069", -1, -1);
++			if (isolateStarts.has(logicalOffset)) append("\u2066", -1, -1);
++			const unit = point.length === 1 ? point : (bidiProxy[bidi.getBidiCharTypeName(point)] ?? "!");
++			append(unit, pointIndex++, owner);
++			logicalOffset += point.length;
++		}
++	}
++	if (isolateEnds.has(logicalOffset)) append("\u2069", -1, -1);
++
++	const levels = bidi.getEmbeddingLevels(proxy, direction);
++	const rendered = graphemes.map(() => "");
++	const rtl = graphemes.map(() => false);
++	for (let i = 0; i < proxy.length; i++) {
++		const source = sourceAt[i]!;
++		const owner = owners[i]!;
++		if (source < 0) continue;
++		const point = points[source]!;
++		const odd = (levels.levels[i]! & 1) !== 0;
++		if (owners[i - 1] !== owner) rtl[owner] = odd;
++		rendered[owner] += (odd ? bidi.getMirroredCharacter(point) : null) ?? shaped[source]!;
++	}
++
++	const cells: BidiCell[] = [];
++	const visited = new Set<number>();
++	let column = 0;
++	for (const index of bidi.getReorderedIndices(proxy, levels)) {
++		const owner = owners[index]!;
++		if (owner < 0 || visited.has(owner)) continue;
++		visited.add(owner);
++		const logical = graphemes[owner]!;
++		const width = visibleWidth(logical.segment);
++		let visual = rendered[owner]!.replace(bidiControl, "");
++		if (visibleWidth(visual) !== width) visual = logical.segment.replace(bidiControl, "");
++		cells.push({ index: logical.index, logical: logical.segment, visual, column, width, rtl: rtl[owner]! });
++		column += width;
++	}
++	return { cells, width: column, direction: levels.paragraphs[0]?.level === 1 ? "rtl" : "ltr" };
++}
++
++/** The existing block cursor sits on the next logical grapheme, or in an extra cell at end. */
++export function visualCarets(
++	text: string,
++	direction: "auto" | "rtl" | "ltr" = "auto",
++): { index: number; column: number }[] | undefined {
++	if (!useVisualBidi() || (!needsBidi(text) && direction === "auto")) return undefined;
++	const { cells, width } = layoutBidi(text, direction);
++	const last = cells.find((cell) => cell.index + cell.logical.length === text.length);
++	const endColumn = last ? last.column + (last.rtl ? 0 : last.width) : width;
++	return [
++		...cells.map(({ index, column }) => ({ index, column: column + (column >= endColumn ? 1 : 0) })),
++		{
++			index: text.length,
++			column: endColumn,
++		},
++	].sort((a, b) => a.column - b.column);
++}
++
++/** Recover logical graphemes covered by a visual cell range; never copy presentation forms. */
++export function copyBidiCells(cells: readonly BidiCell[], start: number, end: number): string {
++	return cells
++		.filter((cell) =>
++			cell.width === 0
++				? cell.column >= start && cell.column <= end
++				: cell.column < end && cell.column + cell.width > start,
++		)
++		.sort((a, b) => a.index - b.index)
++		.map((cell) => cell.logical)
++		.join("");
++}
+diff --git a/packages/tui/src/bidi-terminal.ts b/packages/tui/src/bidi-terminal.ts
+new file mode 100644
+index 0000000..b9b228c
+--- /dev/null
++++ b/packages/tui/src/bidi-terminal.ts
+@@ -0,0 +1,195 @@
++import { type BidiCell, layoutBidi, needsBidi, useVisualBidi } from "./bidi-layout.ts";
++import { CURSOR_MARKER } from "./tui.ts";
++import {
++	AnsiCodeTracker,
++	extractAnsiCode,
++	getGraphemeSegmenter,
++	stripTerminalSequences,
++	visibleWidth,
++	wrapTextWithAnsi,
++} from "./utils.ts";
++
++interface VisualRow {
++	text: string;
++	cells: BidiCell[];
++}
++
++interface LogicalRow {
++	plain: string;
++	cursor?: number;
++	styleChanges: Map<number, string>;
++	directions: Map<number, "rtl" | "ltr">;
++}
++
++const sgr = /^\x1b\[[\d;]*m$/;
++const osc8 = /^\x1b\]8;/;
++// Preserve the application grid: table/quote borders and Markdown list markers are UI chrome.
++const columns = /[│┃║]/gu;
++const prefix = /^ *(?:(?:[-+*•▸›>#]|\/\/|--|\d+[.)]) +)?/u;
++const rtlMarker = "\x1b_pi:b:r\x07";
++const ltrMarker = "\x1b_pi:b:l\x07";
++
++export function stripBidiMarkers(line: string): string {
++	return line.replaceAll(rtlMarker, "").replaceAll(ltrMarker, "");
++}
++
++export function bidiDirectionMarker(direction: "ltr" | "rtl"): string {
++	return direction === "rtl" ? rtlMarker : ltrMarker;
++}
++
++/** Soft rows retain the first-strong direction of their logical source paragraph. */
++export function wrapBidiTextWithAnsi(text: string, width: number): string[] {
++	if (!useVisualBidi() || !needsBidi(text)) return wrapTextWithAnsi(text, width);
++	return wrapTextWithAnsi(text, width, markWrappedBidiRows);
++}
++
++function markWrappedBidiRows(paragraph: string, rows: string[]): string[] {
++	if (rows.length < 2 || !needsBidi(paragraph)) return rows;
++	const marker = bidiDirectionMarker(layoutBidi(stripTerminalSequences(paragraph)).direction);
++	return rows.map((row) => marker + row);
++}
++
++function hasBidiRow(line: string): boolean {
++	return needsBidi(line) || line.includes(rtlMarker) || line.includes(ltrMarker);
++}
++
++/** Visual mapping of an ANSI text row. Unknown control sequences remain in logical mode. */
++export function layoutTerminalRow(line: string): VisualRow | undefined {
++	if (!useVisualBidi() || !hasBidiRow(line)) return undefined;
++	const row = readLogicalRow(line);
++	if (!row || (row.directions.size === 0 && !needsBidi(row.plain))) return undefined;
++	const cells = visualRowCells(row);
++	return { text: emitVisualRow(row, cells), cells };
++}
++
++function readLogicalRow(line: string): LogicalRow | undefined {
++	const tracker = new AnsiCodeTracker();
++	const styleChanges = new Map<number, string>();
++	const directions = new Map<number, "rtl" | "ltr">();
++	let plain = "";
++	let cursor: number | undefined;
++	let offset = 0;
++	for (let i = 0; i < line.length; ) {
++		const ansi = extractAnsiCode(line, i);
++		if (ansi) {
++			if (ansi.code === CURSOR_MARKER) cursor ??= offset;
++			else if (ansi.code === rtlMarker || ansi.code === ltrMarker) {
++				directions.set(offset, ansi.code === rtlMarker ? "rtl" : "ltr");
++			} else if (sgr.test(ansi.code) || osc8.test(ansi.code)) {
++				tracker.process(ansi.code);
++				styleChanges.set(offset, tracker.getActiveCodes());
++			} else return undefined;
++			i += ansi.length;
++		} else {
++			plain += line[i++];
++			offset++;
++		}
++	}
++	return { plain, cursor, styleChanges, directions };
++}
++
++function visualRowCells({ plain, cursor, directions }: LogicalRow): BidiCell[] {
++	const cells: BidiCell[] = [];
++	let width = 0;
++	const append = (slice: string, start: number, ordered?: BidiCell[]) => {
++		if (ordered) {
++			for (const cell of ordered) cells.push({ ...cell, index: start + cell.index, column: width + cell.column });
++			width += ordered.reduce((sum, cell) => sum + cell.width, 0);
++			return;
++		}
++		for (const { index, segment } of getGraphemeSegmenter().segment(slice)) {
++			const cellWidth = visibleWidth(segment);
++			cells.push({
++				index: start + index,
++				logical: segment,
++				visual: segment,
++				column: width,
++				width: cellWidth,
++				rtl: false,
++			});
++			width += cellWidth;
++		}
++	};
++	const appendColumn = (start: number, end: number) => {
++		const part = plain.slice(start, end);
++		const direction = [...directions].find(([index]) => index >= start && index < end)?.[1] ?? "auto";
++		if (!needsBidi(part) && direction === "auto") return append(part, start);
++		const lead = prefix.exec(part)![0].length;
++		const tail = Math.max(lead, part.replace(/ +$/u, "").length);
++		const body = part.slice(lead, tail);
++		if (!body) return append(part, start);
++		const { cells: ordered } = layoutBidi(body, direction);
++		const hasCursor = cursor !== undefined && cursor >= start + lead && cursor <= start + tail;
++		const last =
++			hasCursor && tail < part.length
++				? ordered.findIndex((cell) => cell.index + cell.logical.length === body.length)
++				: -1;
++		append(part.slice(0, lead), start);
++		if (last !== -1) {
++			// The fake EOL cursor provides one cell; move it to the visual end of the logical run.
++			const position = last + (ordered[last]!.rtl ? 0 : 1);
++			append("", start + lead, ordered.slice(0, position));
++			append(" ", start + tail);
++			const shift = ordered[position]?.column ?? 0;
++			append(
++				"",
++				start + lead,
++				ordered.slice(position).map((cell) => ({ ...cell, column: cell.column - shift })),
++			);
++		} else append("", start + lead, ordered);
++		append(part.slice(tail + (last === -1 ? 0 : 1)), start + tail + (last === -1 ? 0 : 1));
++	};
++	let start = 0;
++	for (const match of plain.matchAll(columns)) {
++		appendColumn(start, match.index);
++		append(match[0], match.index);
++		start = match.index + match[0].length;
++	}
++	appendColumn(start, plain.length);
++	return cells;
++}
++
++function emitVisualRow({ plain, cursor, styleChanges }: LogicalRow, cells: readonly BidiCell[]): string {
++	const styled: string[] = [];
++	let style = "";
++	for (let i = 0; i < plain.length; i++) {
++		style = styleChanges.get(i) ?? style;
++		styled.push(style);
++	}
++	let active = "";
++	let text = "";
++	for (const cell of cells) {
++		if (cursor !== undefined && cursor >= cell.index && cursor < cell.index + cell.logical.length)
++			text += CURSOR_MARKER;
++		const style = styled[cell.index] ?? "";
++		if (style !== active) {
++			if (active.includes("\x1b]8;")) text += "\x1b]8;;\x1b\\";
++			if (active) text += "\x1b[0m";
++			text += style;
++			active = style;
++		}
++		text += cell.visual;
++	}
++	if (cursor === plain.length) text += CURSOR_MARKER;
++	if (active.includes("\x1b]8;")) text += "\x1b]8;;\x1b\\";
++	if (active) text += "\x1b[0m";
++	return text;
++}
++
++/** Bounded memoization prevents re-shaping completed Arabic rows on every streaming frame. */
++export class BidiRowCache {
++	private readonly rows = new Map<string, string>();
++
++	render(line: string): string {
++		if (!hasBidiRow(line)) return line;
++		if (!useVisualBidi()) return stripBidiMarkers(line);
++		const cached = this.rows.get(line);
++		if (cached !== undefined) return cached;
++		const rendered = layoutTerminalRow(line)?.text ?? stripBidiMarkers(line);
++		if (line.length < 4096) {
++			if (this.rows.size >= 512) this.rows.delete(this.rows.keys().next().value!);
++			this.rows.set(line, rendered);
++		}
++		return rendered;
++	}
++}
+diff --git a/packages/tui/test/arabic-terminal.test.ts b/packages/tui/test/arabic-terminal.test.ts
+new file mode 100644
+index 0000000..dfad815
+--- /dev/null
++++ b/packages/tui/test/arabic-terminal.test.ts
+@@ -0,0 +1,160 @@
++import assert from "node:assert/strict";
++import { test } from "node:test";
++import { layoutTerminalRow } from "../src/bidi-terminal.ts";
++import { Editor } from "../src/components/editor.ts";
++import { Input } from "../src/components/input.ts";
++import { Markdown } from "../src/components/markdown.ts";
++import { Text } from "../src/components/text.ts";
++import { TuiAltScreen } from "../src/tui-alt-screen.ts";
++import { TuiMainScreen } from "../src/tui-main-screen.ts";
++import { getOsc8LinkAtColumn, stripTerminalSequences, visibleWidth } from "../src/utils.ts";
++import { defaultEditorTheme as testEditorTheme, defaultMarkdownTheme as testMarkdownTheme } from "./test-themes.ts";
++import { VirtualTerminal } from "./virtual-terminal.ts";
++
++process.env.PI_TUI_BIDI = "visual";
++
++for (const Screen of [TuiMainScreen, TuiAltScreen]) {
++	test(`${Screen.name}: mixed Arabic reaches the terminal in visual order without mutating logical content`, async () => {
++		const terminal = new VirtualTerminal(65, 20);
++		const tui = new Screen(terminal);
++		const logical = "المسار هو /src/components/terminal.ts";
++		const text = new Text(logical, 0, 0);
++		tui.addChild(text);
++		tui.start();
++		try {
++			await terminal.waitForRender();
++			const line = terminal.getViewport().find((row) => row.includes("terminal.ts"));
++			assert.match(line ?? "", /^\/src\/components\/terminal\.ts [\uFB50-\uFDFF\uFE70-\uFEFC]/u);
++			assert.equal(stripTerminalSequences(text.render(65)[0]!).trimEnd(), logical);
++			assert.equal(visibleWidth(line!.trimEnd()), visibleWidth(logical));
++		} finally {
++			tui.stop();
++		}
++	});
++}
++
++test("Arabic editor: right arrow moves visually, Delete removes the logical grapheme, and submit stays logical", async () => {
++	const terminal = new VirtualTerminal(50, 15);
++	const tui = new TuiMainScreen(terminal, true);
++	const editor = new Editor(tui, testEditorTheme);
++	let submitted: string | undefined;
++	editor.onSubmit = (text) => {
++		submitted = text;
++	};
++	tui.addChild(editor);
++	tui.setFocus(editor);
++	tui.start();
++	try {
++		terminal.sendInput("\x1b[200~بَتث\x1b[201~");
++		await terminal.waitForRender();
++		const before = terminal.getCursorPosition().x;
++		terminal.sendInput("\x1b[C");
++		await terminal.waitForRender();
++		assert.ok(terminal.getCursorPosition().x > before, "cursor must move towards screen right from RTL end");
++		terminal.sendInput("\x1b[3~");
++		assert.equal(editor.getText(), "بَت");
++		terminal.sendInput("\r");
++		assert.equal(submitted, "بَت");
++	} finally {
++		tui.stop();
++	}
++});
++
++test("resizing creates a soft-wrap continuation without losing the Arabic paragraph direction", async () => {
++	const terminal = new VirtualTerminal(34, 15);
++	const tui = new TuiMainScreen(terminal);
++	tui.addChild(new Text("مرحبا أهلاً Python وگول؟", 0, 0));
++	tui.start();
++	try {
++		await terminal.waitForRender();
++		terminal.resize(13, 15);
++		await terminal.waitForRender();
++		const row = terminal.getViewport().find((line) => line.includes("Python"));
++		assert.match(row?.trimEnd() ?? "", /^؟.*Python$/u);
++	} finally {
++		tui.stop();
++	}
++});
++
++test("Arabic OSC 8 label moves with its link; English and emoji keep their width", () => {
++	const logical =
++		"افتح \x1b]8;;https://example.test/docs\x07\x1b[31mالتوثيق\x1b[0m\x1b]8;;\x07 \u2066(Python 🧪)\u2069";
++	const row = layoutTerminalRow(logical)!;
++	const plain = stripTerminalSequences(row.text);
++	assert.match(plain, /^\(Python 🧪\) /u);
++	assert.equal(visibleWidth(row.text), visibleWidth(logical));
++	assert.equal(getOsc8LinkAtColumn(row.text, visibleWidth("(Python 🧪) ")), "https://example.test/docs");
++	assert.equal(getOsc8LinkAtColumn(row.text, 0), undefined);
++	assert.match(row.text, /\x1b\[31m/u);
++});
++
++test("fullscreen visual Arabic selection copies the logical text", async () => {
++	const terminal = new VirtualTerminal(40, 12);
++	const logical = "السَّلَامُ عَلَيْكُمْ";
++	let copied = "";
++	const tui = new TuiAltScreen(terminal, undefined, undefined, {
++		copySelection: async (text) => {
++			copied = text;
++			return true;
++		},
++	});
++	tui.addChild(new Text(logical, 0, 0));
++	tui.start();
++	try {
++		await terminal.waitForRender();
++		const end = visibleWidth(logical);
++		terminal.sendInput("\x1b[<0;1;1M");
++		terminal.sendInput(`\x1b[<32;${end};1M`);
++		terminal.sendInput(`\x1b[<0;${end};1m`);
++		assert.equal(copied, logical);
++	} finally {
++		tui.stop();
++	}
++});
++
++test("a focused dialog input keeps visual movement and logical grapheme deletion", () => {
++	const input = new Input();
++	input.handleInput("\x1b[200~گَول\x1b[201~");
++	input.handleInput("\x1b[C");
++	input.handleInput("\x1b[3~");
++	assert.equal(input.getValue(), "گَو");
++	input.handleInput("\x7f");
++	input.handleInput("\x7f");
++	assert.equal(input.getValue(), "");
++});
++
++test("native mode does not shape or reorder text on a second layer", async () => {
++	process.env.PI_TUI_BIDI = "native";
++	const terminal = new VirtualTerminal(40, 10);
++	const tui = new TuiMainScreen(terminal);
++	const logical = "استخدم Python 🧪";
++	tui.addChild(new Text(logical, 0, 0));
++	tui.start();
++	try {
++		await terminal.waitForRender();
++		assert.ok(terminal.getViewport().some((row) => row.trimEnd() === logical));
++	} finally {
++		tui.stop();
++		process.env.PI_TUI_BIDI = "visual";
++	}
++});
++
++test("streaming Markdown redraws the previously isolated Arabic letter into a joined form", async () => {
++	const terminal = new VirtualTerminal(56, 16);
++	const tui = new TuiAltScreen(terminal);
++	const markdown = new Markdown("**ب**", 0, 0, testMarkdownTheme);
++	tui.addChild(markdown);
++	tui.start();
++	try {
++		await terminal.waitForRender();
++		assert.match(terminal.getViewport().join("\n"), /\uFE8F/u);
++		markdown.setText("**بت** v1.2.0");
++		tui.renderNow();
++		await terminal.flush();
++		const screen = terminal.getViewport().join("\n");
++		assert.match(screen, /v1\.2\.0 \uFE96\uFE91/u);
++		assert.doesNotMatch(screen, /\uFE8F/u);
++	} finally {
++		tui.stop();
++	}
++});
+diff --git a/packages/tui/unicode-data-license.txt b/packages/tui/unicode-data-license.txt
+new file mode 100644
+index 0000000..56da589
+--- /dev/null
++++ b/packages/tui/unicode-data-license.txt
+@@ -0,0 +1,39 @@
++UNICODE LICENSE V3
++
++COPYRIGHT AND PERMISSION NOTICE
++
++Copyright © 1991-2026 Unicode, Inc.
++
++NOTICE TO USER: Carefully read the following legal agreement. BY
++DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
++SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
++TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
++DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
++
++Permission is hereby granted, free of charge, to any person obtaining a
++copy of data files and any associated documentation (the "Data Files") or
++software and any associated documentation (the "Software") to deal in the
++Data Files or Software without restriction, including without limitation
++the rights to use, copy, modify, merge, publish, distribute, and/or sell
++copies of the Data Files or Software, and to permit persons to whom the
++Data Files or Software are furnished to do so, provided that either (a)
++this copyright and permission notice appear with all copies of the Data
++Files or Software, or (b) this copyright and permission notice appear in
++associated Documentation.
++
++THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
++KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
++MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
++THIRD PARTY RIGHTS.
++
++IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
++BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
++OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
++WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
++ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
++FILES OR SOFTWARE.
++
++Except as contained in this notice, the name of a copyright holder shall
++not be used in advertising or otherwise to promote the sale, use or other
++dealings in these Data Files or Software without prior written
++authorization of the copyright holder.
+diff --git a/scripts/generate-tui-arabic-data.mjs b/scripts/generate-tui-arabic-data.mjs
+new file mode 100644
+index 0000000..4b3fa6a
+--- /dev/null
++++ b/scripts/generate-tui-arabic-data.mjs
+@@ -0,0 +1,43 @@
++// Generate the TUI's fixed-cell Arabic shaping tables from Unicode 17.0.0 UCD text files.
++import { readFileSync, writeFileSync } from "node:fs";
++
++const [unicodeData, joiningTypes] = process.argv.slice(2);
++if (!unicodeData || !joiningTypes) throw new Error("Usage: node scripts/generate-tui-arabic-data.mjs UnicodeData.txt DerivedJoiningType.txt");
++const forms = new Map();
++for (const line of readFileSync(unicodeData, "utf8").split(/\r?\n/)) {
++	const fields = line.split(";");
++	const match = /^<(isolated|final|initial|medial)> ([\dA-F]+)$/.exec(fields[5] ?? "");
++	const cp = Number.parseInt(fields[0], 16);
++	if (!match || cp < 0xfb50 || cp > 0xfefc) continue;
++	const base = Number.parseInt(match[2], 16);
++	if (!/\p{Letter}/u.test(String.fromCodePoint(base))) continue;
++	const entry = forms.get(base) ?? [];
++	entry[["isolated", "final", "initial", "medial"].indexOf(match[1])] = cp;
++	forms.set(base, entry);
++}
++const types = new Map();
++const joins = readFileSync(joiningTypes, "utf8");
++if (!joins.startsWith("# DerivedJoiningType-17.0.0.txt")) throw new Error("Expected Unicode 17.0.0 joining data");
++for (const line of joins.split(/\r?\n/)) {
++	const match = /^([\dA-F]+)(?:\.\.([\dA-F]+))?\s*;\s*([CDLRT])\b/.exec(line);
++	if (!match) continue;
++	const ranges = types.get(match[3]) ?? [];
++	ranges.push(match[2] ? `${match[1]}-${match[2]}` : match[1]);
++	types.set(match[3], ranges);
++}
++const output = [
++	"// Generated by scripts/generate-tui-arabic-data.mjs; do not edit.",
++	"// Unicode Character Database 17.0.0 (Unicode-3.0); see unicode-data-license.txt.",
++	"",
++	"export const arabicForms = new Map<number, readonly number[]>([",
++	...[...forms].sort(([left], [right]) => left - right).map(([base, entry]) =>
++		`\t[0x${base.toString(16)}, [${Array.from({length: entry.length}, (_, index) => entry[index] ? `0x${entry[index].toString(16)}` : "0").join(", ")}]],`,
++	),
++	"]);",
++	"",
++	"export const joiningRanges = {",
++	...[...types].sort().map(([type, ranges]) => `\t${type}: \"${ranges.join(" ")}\",`),
++	"} as const;",
++	"",
++].join("\n");
++writeFileSync(new URL("../packages/tui/src/arabic-data.ts", import.meta.url), output);

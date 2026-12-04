@@ -1,0 +1,30 @@
+{
+  "name": "pi-arabic",
+  "version": "1.0.0",
+  "description": "Arabic and RTL controls and diagnostics for Pi Coding Agent. Full rendering uses the separate Pi Arabic runtime.",
+  "type": "module",
+  "license": "MIT",
+  "author": "MindistryX",
+  "repository": { "type": "git", "url": "git+https://github.com/MindistryX/pi-arabic.git" },
+  "keywords": ["pi-package", "pi-coding-agent", "arabic", "bidi", "rtl", "tui"],
+  "engines": { "node": ">=22.19.0" },
+  "pi": { "extensions": ["./src/extension.mjs"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*", "@earendil-works/pi-tui": "*" },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": { "optional": true },
+    "@earendil-works/pi-tui": { "optional": true }
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.8.0",
+    "@earendil-works/pi-tui": "1.8.0",
+    "@types/node": "22.19.19",
+    "typescript": "7.0.2"
+  },
+  "files": ["src", "docs", "licenses", "README.ar.md", "CONTRIBUTING.md", "LICENSE", "THIRD-PARTY-NOTICES.md", "SECURITY.md", "CHANGELOG.md"],
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "build:runtime": "node scripts/build-runtime.mjs"
+  },
+  "publishConfig": { "access": "public" }
+}
