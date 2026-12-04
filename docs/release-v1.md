@@ -70,7 +70,7 @@ Report vulnerabilities in private. See [SECURITY.md](../SECURITY.md): GitHub Sec
 
 `mindistryx-pi-arabic-runtime-1.0.0-beta.1.tgz` is published with `SHA256SUMS` on this release. Compare with `sha256sum -c SHA256SUMS`, or in PowerShell `Get-FileHash -Algorithm SHA256`.
 
-Runtime archive SHA-256: `6eaa52a75ef776ba89311c24dfbe940eb28a3fe8c31bc5144d86a6050bdffdf6`. The companion archive's checksum is in `SHA256SUMS` on the release page.
+Runtime archive SHA-256: `4480f430ccf264cf45d39f9484882488d41f867d3d59320382430ee866c63132`. The companion archive's checksum is in `SHA256SUMS` on the release page.
 
 ## Report a problem
 
